@@ -14,6 +14,7 @@ FROM deps AS builder
 COPY packages ./packages
 COPY apps/web ./apps/web
 COPY data ./data
+RUN mkdir -p /app/apps/web/public/icons /app/apps/web/public/maps /app/apps/web/public/tiles
 RUN pnpm --filter @robrun/shared build && \
     pnpm --filter @robrun/db build && \
     pnpm --filter @robrun/web build

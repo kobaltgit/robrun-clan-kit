@@ -18,6 +18,7 @@ export async function GET() {
     httpOnly: true,
     sameSite: "lax",
     path: "/",
+    secure: appUrl.startsWith("https://"),
     maxAge: 600,
   });
 

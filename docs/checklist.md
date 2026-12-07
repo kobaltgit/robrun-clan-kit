@@ -22,6 +22,7 @@
 - [x] Расширить 4K-спрайты и игровые иллюстрации на все ключевые разделы штаба (`/operations`, `/treasury`, `/calculators`, `/maps`, `/`, `/login`), добавить резолверы в `@robrun/shared`, `GameIcon` и чёткий CSS-zoom до `250%` на `/shipments` (`Spec-Kit 005`)
 - [x] Подготовить расширенный `README.md` (архитектура, быстрый старт, команды, обновление данных) и полное руководство пользователя/офицера `docs/user-guide.md`
 - [x] Привести код, права, голосовые каналы операций, историю киков/пермбанов (`Leader`), 8-топиковый SSE, иконки и документацию к 100% соответствию (`Spec-Kit 006`, v20 — 159 пунктов)
+- [x] Реализовать развёртывание «под ключ» на Linux VPS (`setup.sh`, `Caddyfile`, GitHub Actions → GHCR, `pnpm data:pack` для GitHub Releases, фикс `apps/web/Dockerfile` и публикация в `kobaltgit/robrun-clan-kit`, `Spec-Kit 007`)
 
 ---
 
@@ -45,3 +46,4 @@
 - `[2026-12-07 05:17:14]` **[ВЫПОЛНЕНО]** Полностью реализован `Spec-Kit 006` (`006-compliance-permissions-voice-realtime`, v20 — 159 пунктов аудита): иерархия рангов (`canManageMemberTarget`, `getAssignableRanks`, `canAssignRank`, `canManagePermabans`), голосовые каналы операций и их автоочистка (`VoiceStateUpdate` / `ChannelDelete` / `cleanupOperationVoiceChannel`), обязательные причины кика, история исключений для `Officer+` и пермбаны/разбаны для `Leader`, единый 8-топиковый SSE-мультиплексор (`useRealtimeRefresh`), SQL-агрегаты казны, фикс `Highlands` (`district-9`), анти-фарминг лимиты репутации (`80 rep / 24h` казна, `20 rep / 24h` общак), аутентичные спрайты `id_card.webp` / `idcard_key_1.webp`, Twitch/YouTube авто-поллер, RU/EN локализация и актуализация `README.md` и `docs/user-guide.md`. Добавлен и отмечен `[x]` пункт в сводке задач.
 
 - `[2026-12-07 05:40:04]` **[ВЫПОЛНЕНО]** Релиз `Spec-Kit 006` (v20) развёрнут на Proxmox LXC CT `109` (`192.168.5.110`): пересобраны `robrun-web-1` и `robrun-bot-1`, применена миграция `0003`, проверены `/api/health`, `/login`, иконки (`id_card.webp`, `idcard_key_1.webp`, `vip_key_1.webp`, `HallFame.webp`) и подключение Discord-бота.
+- `[2026-12-07 06:14:15]` **[ВЫПОЛНЕНО]** По `Spec-Kit 007` (`007-vps-turnkey-assets-deploy`) реализовано развёртывание «под ключ» для Linux VPS (`setup.sh`, `Caddyfile`, профиль `caddy` в `docker-compose.yml`, `pnpm data:pack` в `scripts/pack-assets.ts`, CI/GHCR workflow `.github/workflows/release-images.yml`, фикс `apps/web/Dockerfile`, обновление `README.md` и `docs/user-guide.md`) и создан публичный GitHub-репозиторий `kobaltgit/robrun-clan-kit`. Добавлен и отмечен `[x]` пункт в сводке задач.

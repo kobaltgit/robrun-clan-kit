@@ -15,6 +15,7 @@ services:
       retries: 10
 
   web:
+    image: ghcr.io/${ROBRUN_GHCR_REPO:-kobaltgit/robrun-clan-kit}-web:${ROBRUN_IMAGE_TAG:-latest}
     build:
       context: .
       dockerfile: apps/web/Dockerfile
@@ -23,7 +24,7 @@ services:
       postgres:
         condition: service_healthy
     ports:
-      - "${WEB_PORT:-3000}:3000"
+      - "${WEB_BIND_IP:-0.0.0.0}:${WEB_PORT:-3000}:3000"
     environment:
       NODE_ENV: production
       PORT: "3000"
@@ -45,6 +46,7 @@ services:
       - ./apps/web/public/icons:/app/apps/web/public/icons:ro
 
   bot:
+    image: ghcr.io/${ROBRUN_GHCR_REPO:-kobaltgit/robrun-clan-kit}-bot:${ROBRUN_IMAGE_TAG:-latest}
     build:
       context: .
       dockerfile: apps/bot/Dockerfile
@@ -70,5 +72,24 @@ services:
     volumes:
       - ./data:/app/data:ro
 
+  caddy:
+    image: caddy:2-alpine
+    profiles: ["caddy"]
+    restart: unless-stopped
+    depends_on:
+      - web
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      CADDY_SITE_ADDRESS: ${CADDY_SITE_ADDRESS:-:80}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+
 volumes:
   pgdata:
+  caddy_data:
+  caddy_config:

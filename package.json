@@ -20,7 +20,8 @@
     "data:sync": "tsx scripts/sync-data.ts",
     "data:validate": "tsx scripts/validate-data.ts",
     "data:tiles": "tsx scripts/tile-maps.ts",
-    "data:icons": "tsx scripts/sync-icons.ts"
+    "data:icons": "tsx scripts/sync-icons.ts",
+    "data:pack": "tsx scripts/pack-assets.ts"
   },
   "devDependencies": {
     "@types/node": "^22.15.3",

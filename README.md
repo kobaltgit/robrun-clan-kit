@@ -11,13 +11,13 @@
 [![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?style=flat-square&logo=docker&logoColor=white)](docker-compose.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-22c55e?style=flat-square)](package.json)
 
-[Скриншоты](#-скриншоты) · [Возможности](#-возможности) · [Архитектура](#-архитектура) · [Быстрый запуск](#-быстрый-запуск-через-docker) · [Документация](docs/user-guide.md) · [Обновление данных](#-обновление-игровых-данных-и-иконок)
+[Скриншоты](#-скриншоты) · [Возможности](#-возможности) · [Архитектура](#-архитектура) · [Быстрый запуск на VPS](#-быстрый-запуск-на-linux-vps-под-ключ) · [Документация](docs/user-guide.md) · [Обновление данных и релизы](#-обновление-игровых-данных-ассетов-и-релизов)
 
 </div>
 
 ---
 
-**RobRun Clan Kit** — это автономный тактический штаб для клана в **ROB RUN**, который разворачивается за пару минут через `docker compose up -d --build`.  
+**RobRun Clan Kit** — это автономный тактический штаб для клана в **ROB RUN**, который разворачивается «под ключ» на чистом Linux VPS одной командой (`setup.sh`) с готовыми Docker-образами (GHCR), паком 4K-иконок/карт из GitHub Releases и опциональным авто-HTTPS (Caddy).  
 Сайт и Discord-бот работают в единой связке: заявки в клан, сборы на ограбления/бизвары/конвои, тревога `/raid`, склад общака, смена рангов и вайп-сезоны синхронизируются в реальном времени.
 
 > 📖 **Нужна инструкция для игроков и офицеров?** Откройте полное **[Руководство пользователя и офицера](docs/user-guide.md)** (права 4 рангов, репутация, разбор карт, поставок, инвентаря ограблений и всех 8 калькуляторов).
@@ -141,58 +141,90 @@ flowchart LR
 | [`packages/db`](packages/db) | Схема Drizzle ORM, миграции (`drizzle/`), `LISTEN/NOTIFY` клиент |
 | [`data`](data) | Игровые справочники JSON (`items`, `weapons`, `shipments`, `heists`, `businesses`, `barters`, `maps/*`) |
 | [`discord/layout.json`](discord/layout.json) | Шаблон ролей, категорий и 8 каналов для автонастройки `/setup` |
-| [`scripts`](scripts) | Скрипты синхронизации данных (`sync-data.ts`), 4K-иконок (`sync-icons.ts`), нарезки карт (`tile-maps.ts`) и валидации (`validate-data.ts`) |
+| [`scripts`](scripts) | Скрипты синхронизации данных (`sync-data.ts`), 4K-иконок (`sync-icons.ts`), нарезки карт (`tile-maps.ts`), упаковки ассетов (`pack-assets.ts`) и валидации (`validate-data.ts`) |
+| [`setup.sh`](setup.sh) / [`Caddyfile`](Caddyfile) | Интерактивный установщик/апдейтер «под ключ» для Linux VPS и конфиг авто-HTTPS (Caddy) |
+| [`.github/workflows`](.github/workflows/release-images.yml) | CI-проверки, сборка и публикация Docker-образов в GHCR + релизы тегов `v*` |
 | [`docs`](docs) | [Руководство пользователя](docs/user-guide.md), чеклист, девлог и трекер багов |
 
 ---
 
-## 🚀 Быстрый запуск через Docker
+## 🚀 Быстрый запуск на Linux VPS (под ключ)
 
-### 1. Создайте приложение в Discord Developer Portal
+### Шаг 1. Подготовьте приложение в Discord Developer Portal
 1. Перейдите в [Discord Developer Portal](https://discord.com/developers/applications) и нажмите **New Application**.
 2. В разделе **OAuth2 → Redirects** добавьте callback-URL вашего штаба:
+   - С доменом (рекомендуется для VPS): `https://hq.your-domain.com/api/auth/callback`
+   - По IP без домена: `http://<PUBLIC_IP>:3000/api/auth/callback`
    - Локально: `http://localhost:3000/api/auth/callback`
-   - На сервере / домене: `https://your-domain-or-ip/api/auth/callback`
 3. В разделе **Bot → Privileged Gateway Intents** обязательно включите **`SERVER MEMBERS INTENT`** (нужен для мгновенного авто-кика при снятии роли или кике с сервера).
-4. В **OAuth2 → URL Generator** выберите scopes `bot` + `applications.commands` и права `Administrator` (или `Manage Roles`, `Manage Channels`, `Kick Members`, `Ban Members`, `Send Messages`, `Embed Links`, `Read Message History`, `Connect`, `Move Members`), затем пригласите бота на сервер клана.
-
-### 2. Настройте `.env`
-```bash
-cp .env.example .env
-```
-Заполните обязательные переменные в `.env`:
-
-| Переменная | Описание |
-|---|---|
-| `APP_URL` | Внешний URL сайта без слеша в конце (например, `http://192.168.5.110:3000` или `https://hq.myclan.gg`) |
-| `POSTGRES_PASSWORD` и `DATABASE_URL` | Пароль БД и строка подключения `postgresql://robrun:<pass>@postgres:5432/robrun` |
-| `SESSION_SECRET` | Случайная строка `32+` символов для шифрования сессий |
-| `INTERNAL_BRIDGE_SECRET` | Случайный секрет `32+` символов для моста `web ↔ bot` |
-| `DISCORD_CLIENT_ID` / `DISCORD_CLIENT_SECRET` | Данные из раздела OAuth2 приложения Discord |
-| `DISCORD_BOT_TOKEN` | Токен бота из раздела Bot |
-| `DISCORD_GUILD_ID` | ID вашего кланового Discord-сервера (включите режим разработчика в Discord → ПКМ по серверу → Копировать ID) |
-
-*(Переменные `TWITCH_CLIENT_ID`, `TWITCH_CLIENT_SECRET`, `YOUTUBE_API_KEY` опциональны — при их заполнении бот автоматически отслеживает начало и завершение эфиров Twitch/YouTube; без них доступна ручная команда `/stream`.)*
-
-### 3. Подготовьте иконки (опционально, но рекомендуется)
-Игровые `.webp`-спрайты исключены из Git и монтируются read-only томом в `docker-compose.yml` (`./apps/web/public/icons:/app/apps/web/public/icons:ro`). Если запускаете проект локально на машине с Node.js и установленным Steam-клиентом ROB RUN:
-```bash
-pnpm install
-pnpm data:icons   # Извлечёт 4K-спрайты из ROB RUN_Data (или доберёт с robrunwiki.com)
-```
-> При отсутствии файлов в `apps/web/public/icons/` сайт остаётся полностью рабочим: компонент `GameIcon` автоматически отображает аккуратные векторные SVG-заглушки.
-
-### 4. Запустите стек и выполните `/setup`
-```bash
-docker compose up -d --build
-```
-После старта контейнеров:
-- Проверьте здоровье: `curl http://localhost:3000/api/health` → `{"ok":true,"db":"connected"}`.
-- Войдите на сайт под аккаунтом владельца Discord-сервера (`Leader`) — откроется мастер **`/setup`**, либо выполните **`/setup`** прямо в Discord для автоматического создания ролей и каналов.
+4. Скопируйте `Application ID` (`DISCORD_CLIENT_ID`), `Client Secret` (`DISCORD_CLIENT_SECRET`), токен бота (`DISCORD_BOT_TOKEN`) и ID вашего Discord-сервера (`DISCORD_GUILD_ID`).
 
 ---
 
-## 🔄 Обновление игровых данных и иконок
+### Вариант A. Установка в 1 команду (`setup.sh` — рекомендуется)
+
+На чистом **Linux VPS** (Ubuntu / Debian, от `root` или пользователя с `sudo`) выполните:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/kobaltgit/robrun-clan-kit/main/setup.sh | bash
+```
+
+Интерактивный мастер **`setup.sh`** сделает всё автоматически:
+1. Проверит и при необходимости установит Docker, Docker Compose v2, `git`, `curl`, `openssl`.
+2. Предложит выбрать действие:
+   - **`[1]` Первичная установка под ключ** (клонирование в `/opt/robrun`, подготовка ассетов и `.env`, запуск контейнеров);
+   - **`[2]` Обновление проекта** (`git pull`, обновление образов и опционально ассетов — **без потери `.env` и БД клана**);
+   - **`[3]` Обновление только пака иконок и карт** + автоматический `docker compose restart web`;
+   - **`[4]` Статус и диагностика** (`docker compose ps`, `/api/health`, логи `web` и `bot`).
+3. Скачает единый архив **`robrun-assets-pack.tar.gz`** (`icons` + `maps` + `tiles`) из последнего GitHub Release и проверит контрольную сумму `SHA-256` **до старта контейнеров** *(на VPS не нужны ни Steam, ни игра, ни Node.js)*.
+4. Настроит доступ:
+   - **Домен + авто-HTTPS (Caddy):** поднимет контейнер `caddy:2-alpine` (профиль `caddy`), сам выпустит бесплатный SSL-сертификат Let's Encrypt и направит трафик (включая SSE без буферизации) по `https://ваш-домен`.
+   - **По IP без домена:** откроет `http://<VPS_IP>:3000`.
+5. Сам сгенерирует криптографические секреты (`POSTGRES_PASSWORD`, `SESSION_SECRET`, `INTERNAL_BRIDGE_SECRET`), соберёт `.env`, запустит стек через **готовые образы GHCR** (`~20–30` сек, работает даже на VPS с 1 ГБ RAM) или локально через `--build`.
+6. Проверит `/api/health` и выведет **готовую ссылку-приглашение бота** на ваш Discord-сервер со всеми правами (`Manage Roles`, `Manage Channels`, `Kick Members`, `Ban Members`, `Connect`, `Move Members` и т.д.).
+
+> После приглашения бота откройте сайт (или выполните **`/setup`** в Discord), чтобы автоматически создать клановые роли и каналы и получить ранг `Leader`.
+
+---
+
+### Вариант B. Ручное развёртывание через Docker Compose
+
+Если вы настраиваете сервер вручную:
+
+1. **Скачайте и настройте конфиг:**
+```bash
+git clone https://github.com/kobaltgit/robrun-clan-kit.git && cd robrun-clan-kit
+cp .env.example .env
+```
+Заполните в `.env`:
+
+| Переменная | Описание |
+|---|---|
+| `APP_URL` | Публичный URL без слеша в конце (`https://hq.myclan.gg` или `http://<IP>:3000`) |
+| `POSTGRES_PASSWORD` и `DATABASE_URL` | Надёжный пароль БД и строка `postgresql://robrun:<pass>@postgres:5432/robrun` |
+| `SESSION_SECRET` / `INTERNAL_BRIDGE_SECRET` | Случайные строки `32+` символов (`openssl rand -hex 32`) |
+| `DISCORD_CLIENT_ID` / `DISCORD_CLIENT_SECRET` / `DISCORD_BOT_TOKEN` / `DISCORD_GUILD_ID` | Ключи из Discord Developer Portal и ID сервера |
+| `COMPOSE_PROFILES` / `CADDY_SITE_ADDRESS` / `WEB_BIND_IP` | *(Для домена и авто-HTTPS)*: `COMPOSE_PROFILES=caddy`, `CADDY_SITE_ADDRESS=hq.myclan.gg`, `WEB_BIND_IP=127.0.0.1` |
+
+*(Переменные `TWITCH_CLIENT_ID`, `TWITCH_CLIENT_SECRET`, `YOUTUBE_API_KEY` опциональны — при их заполнении бот автоматически отслеживает начало и завершение эфиров Twitch/YouTube; без них доступна ручная команда `/stream`.)*
+
+2. **Подготовьте ассеты (`icons/`, `maps/`, `tiles/`):**  
+Скачайте `robrun-assets-pack.tar.gz` из [GitHub Releases](https://github.com/kobaltgit/robrun-clan-kit/releases/latest) и распакуйте в корень репозитория (`tar -xzf robrun-assets-pack.tar.gz`), либо соберите на машине с игрой (`pnpm data:icons && pnpm data:tiles`).
+> При отсутствии файлов в `apps/web/public/icons/` компонент `GameIcon` подставит векторные SVG-заглушки, но для 5 интерактивных карт обязательно нужны `maps/` и `tiles/`.
+
+3. **Запустите стек:**
+```bash
+# Быстрый старт из готовых образов GHCR:
+docker compose pull web bot && docker compose up -d
+
+# Либо локальная сборка из исходников (для форков / разработки):
+docker compose up -d --build
+```
+Проверьте здоровье: `curl http://localhost:3000/api/health` → `{"ok":true,"db":"connected"}`.
+
+---
+
+## 🔄 Обновление игровых данных, ассетов и релизов
 
 Игровые справочники в `data/` и ассеты полностью отделены от пользовательской БД PostgreSQL — при обновлении **ROB RUN** прогресс клана не теряется:
 
@@ -201,7 +233,12 @@ pnpm data:sync      # Сбор актуальных данных (MetaForge, ROB
 pnpm data:icons     # Только перегенерация WebP-спрайтов (добавьте -- --force для перезаписи)
 pnpm data:tiles     # Перенарезка спутниковых тайлов карт Лути-Бей и Поселений
 pnpm data:validate  # Проверка всех JSON-справочников по Zod-схемам
+pnpm data:pack      # Упаковка public/{icons,maps,tiles} в dist-release/robrun-assets-pack.tar.gz + .sha256
 ```
+
+- **Автосборка GHCR (`.github/workflows/release-images.yml`):** при `push` в `main` или тега `v*` GitHub Actions прогоняет проверки и публикует образы `ghcr.io/kobaltgit/robrun-clan-kit-web` и `ghcr.io/kobaltgit/robrun-clan-kit-bot`, а для тегов `v*` создаёт GitHub Release *(не забудьте после первой публикации переключить видимость обоих пакетов GHCR в `Public` в настройках GitHub)*.
+- **Загрузка Asset Pack в релиз:** на локальной машине с извлечёнными иконками/картами выполните `pnpm data:pack -- --upload v0.2.0` (требуется `gh` CLI) или загрузите файлы из `dist-release/` в релиз на GitHub вручную.
+- При обновлении только ассетов на работающем VPS не забудьте выполнить `docker compose restart web` (пункт `[3]` в `setup.sh` делает это сам), чтобы Next.js переиндексировал новые файлы в `public/`.
 
 > Скрипт `sync-icons.ts` при наличии установленной игры (`ROBRUN_GAME_DIR` или `D:\SteamLibrary\steamapps\common\Rob Run`) и Python (`UnityPy`) извлекает оригинальные 4K-спрайты (`shipments/`, `weapons/`, `items/`, `buildings/`, `ui/`) в lossless WebP, а при отсутствии клиента автоматически подтягивает доступные иконки с `robrunwiki.com`.
 
