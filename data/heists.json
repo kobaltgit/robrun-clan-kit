@@ -1,0 +1,1072 @@
+[
+  {
+    "id": "looty-bay-bank",
+    "name_ru": "Банк Лути-Бей",
+    "name_en": "Looty Bay Bank",
+    "type": "bank",
+    "description": "The Central Bank of Looty Bay. Behind the doors of the city’s largest bank lies a massive vault. There’s definitely something worth stealing in there.",
+    "x": 3179.1,
+    "y": 1601.6,
+    "required_tools": [
+      {
+        "item_id": "drill_1",
+        "name_ru": "Бур",
+        "name_en": "Drill",
+        "role": "tool",
+        "qty": 1,
+        "optional": false,
+        "purpose_ru": "банковское хранилище",
+        "purpose_en": "bank vault",
+        "icon": "/icons/items/drill_1.webp"
+      },
+      {
+        "item_id": "vip_key_5",
+        "name_ru": "ID-карта",
+        "name_en": "ID Card",
+        "role": "key",
+        "qty": 1,
+        "purpose_ru": "золотохранилище",
+        "purpose_en": "gold vault",
+        "icon": "/icons/items/vip_key_5.webp"
+      },
+      {
+        "item_id": "mini_drill_1",
+        "name_ru": "Мини-бур",
+        "name_en": "Mini Drill",
+        "role": "tool",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "банковские сейфы",
+        "purpose_en": "bank safes",
+        "icon": "/icons/items/mini_drill_1.webp"
+      }
+    ],
+    "loot": [],
+    "source": "ROB RUN Game & MetaForge"
+  },
+  {
+    "id": "police-station",
+    "name_ru": "Полицейский участок",
+    "name_en": "Police Station",
+    "type": "police",
+    "description": "Central Police Department of Looty Bay. A bastion of law and order where you can join the force or pick up a powerful arsenal from the confiscated goods warehouse.",
+    "x": 1990.6,
+    "y": 2723.3,
+    "required_tools": [
+      {
+        "item_id": "vip_key_4",
+        "name_ru": "ID-карта",
+        "name_en": "ID Card",
+        "role": "key",
+        "qty": 1,
+        "purpose_ru": "арсенал",
+        "purpose_en": "armory",
+        "icon": "/icons/items/vip_key_4.webp"
+      },
+      {
+        "item_id": "vip_key_2",
+        "name_ru": "ID-карта",
+        "name_en": "ID Card",
+        "role": "key",
+        "qty": 1,
+        "purpose_ru": "запертая комната",
+        "purpose_en": "locked room",
+        "icon": "/icons/items/vip_key_2.webp"
+      },
+      {
+        "item_id": "mini_drill_1",
+        "name_ru": "Мини-бур",
+        "name_en": "Mini Drill",
+        "role": "tool",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейфы без ключа",
+        "purpose_en": "safes w/o key",
+        "icon": "/icons/items/mini_drill_1.webp"
+      }
+    ],
+    "loot": [],
+    "source": "ROB RUN Game & MetaForge"
+  },
+  {
+    "id": "grand-hotel",
+    "name_ru": "Гранд-отель",
+    "name_en": "Grand Hotel",
+    "type": "hotel",
+    "description": "The most prestigious hotel in Looty Bay. Accommodates the most influential people.",
+    "x": 1190.4,
+    "y": 2076.6,
+    "required_tools": [
+      {
+        "item_id": "vip_key_1",
+        "name_ru": "Ключ-карта",
+        "name_en": "Keycard",
+        "role": "key",
+        "qty": 1,
+        "purpose_ru": "тайный склад",
+        "purpose_en": "secret warehouse",
+        "icon": "/icons/items/vip_key_1.webp"
+      },
+      {
+        "item_id": "auto_flipper_1",
+        "name_ru": "Джеммер",
+        "name_en": "Jammer",
+        "role": "tool",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "только угон Ламбы",
+        "purpose_en": "Lambo exhibit only",
+        "icon": "/icons/items/auto_flipper_1.webp"
+      },
+      {
+        "item_id": "mini_drill_1",
+        "name_ru": "Мини-бур",
+        "name_en": "Mini Drill",
+        "role": "tool",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейфы без ключа",
+        "purpose_en": "safes w/o key",
+        "icon": "/icons/items/mini_drill_1.webp"
+      }
+    ],
+    "loot": [],
+    "source": "ROB RUN Game & MetaForge"
+  },
+  {
+    "id": "strip-club",
+    "name_ru": "Стриптиз-клуб",
+    "name_en": "Strip Club",
+    "type": "strip_club",
+    "description": "A club where you can relax both your soul and your senses.",
+    "x": 814.3,
+    "y": 2764.2,
+    "required_tools": [
+      {
+        "item_id": "room_key_13",
+        "name_ru": "Ключ от комнаты",
+        "name_en": "Room Key",
+        "role": "key",
+        "qty": 1,
+        "purpose_ru": "VIP-комната",
+        "purpose_en": "VIP room",
+        "icon": "/icons/items/room_key_13.webp"
+      },
+      {
+        "item_id": "safe_key_3",
+        "name_ru": "Ключ от сейфа",
+        "name_en": "Safe Key",
+        "role": "key",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейф",
+        "purpose_en": "safe",
+        "icon": "/icons/items/safe_key_3.webp"
+      },
+      {
+        "item_id": "mini_drill_1",
+        "name_ru": "Мини-бур",
+        "name_en": "Mini Drill",
+        "role": "tool",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейфы без ключа",
+        "purpose_en": "safes w/o key",
+        "icon": "/icons/items/mini_drill_1.webp"
+      }
+    ],
+    "loot": [],
+    "source": "ROB RUN Game & MetaForge"
+  },
+  {
+    "id": "cottage-no-3",
+    "name_ru": "Коттедж №3",
+    "name_en": "Cottage No. 3",
+    "type": "drug_house",
+    "description": "A cottage in an elite neighborhood. Rumor has it that its owner was very fond of all kinds of exotic plants.",
+    "x": 1444.6,
+    "y": 1133.5,
+    "required_tools": [
+      {
+        "item_id": "room_key_7",
+        "name_ru": "Ключ от комнаты",
+        "name_en": "Room Key",
+        "role": "key",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "комната (один из коттеджей)",
+        "purpose_en": "room (Loraine Hills cottage)",
+        "icon": "/icons/items/room_key_7.webp"
+      },
+      {
+        "item_id": "vip_key_3",
+        "name_ru": "ID-карта",
+        "name_en": "ID Card",
+        "role": "key",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "комната (один из коттеджей)",
+        "purpose_en": "room (Loraine Hills cottage)",
+        "icon": "/icons/items/vip_key_3.webp"
+      },
+      {
+        "item_id": "safe_key_14",
+        "name_ru": "Ключ от сейфа",
+        "name_en": "Safe Key",
+        "role": "key",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейф (один из коттеджей)",
+        "purpose_en": "safe (Loraine Hills cottage)",
+        "icon": "/icons/items/safe_key_14.webp"
+      },
+      {
+        "item_id": "mini_drill_1",
+        "name_ru": "Мини-бур",
+        "name_en": "Mini Drill",
+        "role": "tool",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейфы без ключа",
+        "purpose_en": "safes w/o key",
+        "icon": "/icons/items/mini_drill_1.webp"
+      }
+    ],
+    "loot": [],
+    "source": "ROB RUN Game & MetaForge"
+  },
+  {
+    "id": "gas-station",
+    "name_ru": "Заправка",
+    "name_en": "Gas Station",
+    "type": "gas_station",
+    "description": "This gas station with a repair shop is the officer's favorite hangout spot.",
+    "x": 2881.4,
+    "y": 2355.1,
+    "required_tools": [
+      {
+        "item_id": "room_key_5",
+        "name_ru": "Ключ от комнаты",
+        "name_en": "Room Key",
+        "role": "key",
+        "qty": 1,
+        "purpose_ru": "левая комната",
+        "purpose_en": "left hidden room",
+        "icon": "/icons/items/room_key_5.webp"
+      },
+      {
+        "item_id": "room_key_6",
+        "name_ru": "Ключ от комнаты",
+        "name_en": "Room Key",
+        "role": "key",
+        "qty": 1,
+        "purpose_ru": "правая комната",
+        "purpose_en": "right hidden room",
+        "icon": "/icons/items/room_key_6.webp"
+      },
+      {
+        "item_id": "safe_key_12",
+        "name_ru": "Ключ от сейфа",
+        "name_en": "Safe Key",
+        "role": "key",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейф",
+        "purpose_en": "safe",
+        "icon": "/icons/items/safe_key_12.webp"
+      },
+      {
+        "item_id": "mini_drill_1",
+        "name_ru": "Мини-бур",
+        "name_en": "Mini Drill",
+        "role": "tool",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейфы без ключа",
+        "purpose_en": "safes w/o key",
+        "icon": "/icons/items/mini_drill_1.webp"
+      }
+    ],
+    "loot": [],
+    "source": "ROB RUN Game & MetaForge"
+  },
+  {
+    "id": "jewelry-store-east",
+    "name_ru": "Ювелирный магазин: восток",
+    "name_en": "Jewelry Store: East",
+    "type": "jewellery_store",
+    "description": "The eastern branch of the Brittany jewelry store selling unique jewelry.",
+    "x": 3245.7,
+    "y": 2596.3,
+    "required_tools": [],
+    "loot": [],
+    "source": "ROB RUN Game & MetaForge"
+  },
+  {
+    "id": "jewelry-store-west",
+    "name_ru": "Ювелирный магазин: запад",
+    "name_en": "Jewelry Store: West",
+    "type": "jewellery_store",
+    "description": "The western branch of the Brittany jewelry store selling unique jewelry.",
+    "x": 942.1,
+    "y": 2385.6,
+    "required_tools": [],
+    "loot": [],
+    "source": "ROB RUN Game & MetaForge"
+  },
+  {
+    "id": "art-gallery",
+    "name_ru": "Художественная галерея",
+    "name_en": "Art Gallery",
+    "type": "gallery",
+    "description": "The central art gallery in Looty Bay, displaying priceless works of art.",
+    "x": 2147.8,
+    "y": 3069.2,
+    "required_tools": [
+      {
+        "item_id": "vip_key_6",
+        "name_ru": "ID-карта",
+        "name_en": "ID Card",
+        "role": "key",
+        "qty": 1,
+        "purpose_ru": "хранилище галереи",
+        "purpose_en": "gallery vault",
+        "icon": "/icons/items/vip_key_6.webp"
+      },
+      {
+        "item_id": "glass_cutter_1",
+        "name_ru": "Стеклорез",
+        "name_en": "Glass Cutter",
+        "role": "tool",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "экспонаты за стеклом",
+        "purpose_en": "glass exhibits",
+        "icon": "/icons/items/glass_cutter_1.webp"
+      },
+      {
+        "item_id": "mini_drill_1",
+        "name_ru": "Мини-бур",
+        "name_en": "Mini Drill",
+        "role": "tool",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейфы без ключа",
+        "purpose_en": "safes w/o key",
+        "icon": "/icons/items/mini_drill_1.webp"
+      }
+    ],
+    "loot": [],
+    "source": "ROB RUN Game & MetaForge"
+  },
+  {
+    "id": "reef-hotel",
+    "name_ru": "Отель Reef",
+    "name_en": "Reef Hotel",
+    "type": "hotel",
+    "description": "The blue Reef Hotel overlooking the ocean.",
+    "x": 1100.3,
+    "y": 2807.9,
+    "required_tools": [
+      {
+        "item_id": "room_key_12",
+        "name_ru": "Ключ от комнаты",
+        "name_en": "Room Key",
+        "role": "key",
+        "qty": 1,
+        "purpose_ru": "запертая комната",
+        "purpose_en": "locked room",
+        "icon": "/icons/items/room_key_12.webp"
+      },
+      {
+        "item_id": "safe_key_2",
+        "name_ru": "Ключ от сейфа",
+        "name_en": "Safe Key",
+        "role": "key",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейф",
+        "purpose_en": "safe",
+        "icon": "/icons/items/safe_key_2.webp"
+      },
+      {
+        "item_id": "mini_drill_1",
+        "name_ru": "Мини-бур",
+        "name_en": "Mini Drill",
+        "role": "tool",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейфы без ключа",
+        "purpose_en": "safes w/o key",
+        "icon": "/icons/items/mini_drill_1.webp"
+      }
+    ],
+    "loot": [],
+    "source": "ROB RUN Game & MetaForge"
+  },
+  {
+    "id": "seasons-hotel",
+    "name_ru": "Отель Seasons",
+    "name_en": "Seasons Hotel",
+    "type": "hotel",
+    "description": "The yellow Seasons Hotel overlooking the pier.",
+    "x": 1350.1,
+    "y": 2803.8,
+    "required_tools": [
+      {
+        "item_id": "safe_key_1",
+        "name_ru": "Ключ от сейфа",
+        "name_en": "Safe Key",
+        "role": "key",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейф",
+        "purpose_en": "safe",
+        "icon": "/icons/items/safe_key_1.webp"
+      },
+      {
+        "item_id": "mini_drill_1",
+        "name_ru": "Мини-бур",
+        "name_en": "Mini Drill",
+        "role": "tool",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейфы без ключа",
+        "purpose_en": "safes w/o key",
+        "icon": "/icons/items/mini_drill_1.webp"
+      }
+    ],
+    "loot": [],
+    "source": "ROB RUN Game & MetaForge"
+  },
+  {
+    "id": "ocean-breeze-cafe",
+    "name_ru": "Кафе Ocean Breeze",
+    "name_en": "Ocean Breeze Café",
+    "type": "cafe",
+    "description": "A small, cozy café on the pier.",
+    "x": 1224.1,
+    "y": 3412.5,
+    "required_tools": [
+      {
+        "item_id": "safe_key_6",
+        "name_ru": "Ключ от сейфа",
+        "name_en": "Safe Key",
+        "role": "key",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейф",
+        "purpose_en": "safe",
+        "icon": "/icons/items/safe_key_6.webp"
+      },
+      {
+        "item_id": "mini_drill_1",
+        "name_ru": "Мини-бур",
+        "name_en": "Mini Drill",
+        "role": "tool",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейфы без ключа",
+        "purpose_en": "safes w/o key",
+        "icon": "/icons/items/mini_drill_1.webp"
+      }
+    ],
+    "loot": [],
+    "source": "ROB RUN Game & MetaForge"
+  },
+  {
+    "id": "equipment-store-east",
+    "name_ru": "Магазин снаряжения: восток",
+    "name_en": "Equipment Store: East",
+    "type": "equipment_store",
+    "description": "Here you can purchase munitions and protective gear.",
+    "x": 3114.1,
+    "y": 3078.3,
+    "required_tools": [
+      {
+        "item_id": "room_key_4",
+        "name_ru": "Ключ от комнаты",
+        "name_en": "Room Key",
+        "role": "key",
+        "qty": 1,
+        "purpose_ru": "запертая комната",
+        "purpose_en": "locked room",
+        "icon": "/icons/items/room_key_4.webp"
+      },
+      {
+        "item_id": "mini_drill_1",
+        "name_ru": "Мини-бур",
+        "name_en": "Mini Drill",
+        "role": "tool",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейфы без ключа",
+        "purpose_en": "safes w/o key",
+        "icon": "/icons/items/mini_drill_1.webp"
+      }
+    ],
+    "loot": [],
+    "source": "ROB RUN Game & MetaForge"
+  },
+  {
+    "id": "equipment-store-west",
+    "name_ru": "Магазин снаряжения: запад",
+    "name_en": "Equipment Store: West",
+    "type": "equipment_store",
+    "description": "Here you can purchase munitions and protective gear.",
+    "x": 1280.9,
+    "y": 2500.1,
+    "required_tools": [
+      {
+        "item_id": "room_key_2",
+        "name_ru": "Ключ от комнаты",
+        "name_en": "Room Key",
+        "role": "key",
+        "qty": 1,
+        "purpose_ru": "запертая комната",
+        "purpose_en": "locked room",
+        "icon": "/icons/items/room_key_2.webp"
+      },
+      {
+        "item_id": "mini_drill_1",
+        "name_ru": "Мини-бур",
+        "name_en": "Mini Drill",
+        "role": "tool",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейфы без ключа",
+        "purpose_en": "safes w/o key",
+        "icon": "/icons/items/mini_drill_1.webp"
+      }
+    ],
+    "loot": [],
+    "source": "ROB RUN Game & MetaForge"
+  },
+  {
+    "id": "rusty-burgers-cafe",
+    "name_ru": "Кафе Rusty Burgers",
+    "name_en": "Rusty Burgers Café",
+    "type": "cafe",
+    "description": "A cozy burger place in the business district of Looty Bay.",
+    "x": 2889.2,
+    "y": 2609.3,
+    "required_tools": [
+      {
+        "item_id": "safe_key_11",
+        "name_ru": "Ключ от сейфа",
+        "name_en": "Safe Key",
+        "role": "key",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейф",
+        "purpose_en": "safe",
+        "icon": "/icons/items/safe_key_11.webp"
+      },
+      {
+        "item_id": "mini_drill_1",
+        "name_ru": "Мини-бур",
+        "name_en": "Mini Drill",
+        "role": "tool",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейфы без ключа",
+        "purpose_en": "safes w/o key",
+        "icon": "/icons/items/mini_drill_1.webp"
+      }
+    ],
+    "loot": [],
+    "source": "ROB RUN Game & MetaForge"
+  },
+  {
+    "id": "electronics-store-downtown",
+    "name_ru": "Магазин электроники: центр",
+    "name_en": "Electronics Store · Downtown",
+    "type": "electronics_store",
+    "description": "The eastern branch of the Emporium store. It sells smartphones, laptops, as well as other electronics and household appliances.",
+    "x": 2823.8,
+    "y": 1962.7,
+    "required_tools": [],
+    "loot": [],
+    "source": "ROB RUN Game & MetaForge"
+  },
+  {
+    "id": "electronics-store-sunny-beach",
+    "name_ru": "Магазин электроники: Санни-Бич",
+    "name_en": "Electronics Store · Sunny Beach",
+    "type": "electronics_store",
+    "description": "The western branch of the Emporium store. It sells smartphones, laptops, as well as other electronics and household appliances.",
+    "x": 1437,
+    "y": 2578.5,
+    "required_tools": [
+      {
+        "item_id": "safe_key_13",
+        "name_ru": "Ключ от сейфа",
+        "name_en": "Safe Key",
+        "role": "key",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейф",
+        "purpose_en": "safe",
+        "icon": "/icons/items/safe_key_13.webp"
+      },
+      {
+        "item_id": "mini_drill_1",
+        "name_ru": "Мини-бур",
+        "name_en": "Mini Drill",
+        "role": "tool",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейфы без ключа",
+        "purpose_en": "safes w/o key",
+        "icon": "/icons/items/mini_drill_1.webp"
+      }
+    ],
+    "loot": [],
+    "source": "ROB RUN Game & MetaForge"
+  },
+  {
+    "id": "convenience-store-sunny-beach",
+    "name_ru": "Магазин у дома: Санни-Бич",
+    "name_en": "Convenience Store · Sunny Beach",
+    "type": "mini_market",
+    "description": "A convenience store in the business district of Looty Bay, next to the bridge.",
+    "x": 1037.6,
+    "y": 2456.5,
+    "required_tools": [
+      {
+        "item_id": "room_key_11",
+        "name_ru": "Ключ от комнаты",
+        "name_en": "Room Key",
+        "role": "key",
+        "qty": 1,
+        "purpose_ru": "запертая комната",
+        "purpose_en": "locked room",
+        "icon": "/icons/items/room_key_11.webp"
+      },
+      {
+        "item_id": "safe_key_9",
+        "name_ru": "Ключ от сейфа",
+        "name_en": "Safe Key",
+        "role": "key",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейф",
+        "purpose_en": "safe",
+        "icon": "/icons/items/safe_key_9.webp"
+      },
+      {
+        "item_id": "mini_drill_1",
+        "name_ru": "Мини-бур",
+        "name_en": "Mini Drill",
+        "role": "tool",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейфы без ключа",
+        "purpose_en": "safes w/o key",
+        "icon": "/icons/items/mini_drill_1.webp"
+      }
+    ],
+    "loot": [],
+    "source": "ROB RUN Game & MetaForge"
+  },
+  {
+    "id": "convenience-store-downtown-center",
+    "name_ru": "Магазин у дома: центр",
+    "name_en": "Convenience Store · Downtown · Center",
+    "type": "mini_market",
+    "description": "A convenience store in the business district of Looty Bay.",
+    "x": 3532.7,
+    "y": 2417.6,
+    "required_tools": [
+      {
+        "item_id": "safe_key_8",
+        "name_ru": "Ключ от сейфа",
+        "name_en": "Safe Key",
+        "role": "key",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейф",
+        "purpose_en": "safe",
+        "icon": "/icons/items/safe_key_8.webp"
+      },
+      {
+        "item_id": "mini_drill_1",
+        "name_ru": "Мини-бур",
+        "name_en": "Mini Drill",
+        "role": "tool",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейфы без ключа",
+        "purpose_en": "safes w/o key",
+        "icon": "/icons/items/mini_drill_1.webp"
+      }
+    ],
+    "loot": [],
+    "source": "ROB RUN Game & MetaForge"
+  },
+  {
+    "id": "pharmacy-sunny-beach",
+    "name_ru": "Аптека: Санни-Бич",
+    "name_en": "Pharmacy · Sunny Beach",
+    "type": "pharmacy",
+    "description": "A branch of the major Looty Bay pharmacy chain in the resort area.",
+    "x": 1385.9,
+    "y": 2561.2,
+    "required_tools": [
+      {
+        "item_id": "room_key_9",
+        "name_ru": "Ключ от комнаты",
+        "name_en": "Room Key",
+        "role": "key",
+        "qty": 1,
+        "purpose_ru": "запертая комната",
+        "purpose_en": "locked room",
+        "icon": "/icons/items/room_key_9.webp"
+      },
+      {
+        "item_id": "safe_key_5",
+        "name_ru": "Ключ от сейфа",
+        "name_en": "Safe Key",
+        "role": "key",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейф",
+        "purpose_en": "safe",
+        "icon": "/icons/items/safe_key_5.webp"
+      },
+      {
+        "item_id": "mini_drill_1",
+        "name_ru": "Мини-бур",
+        "name_en": "Mini Drill",
+        "role": "tool",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейфы без ключа",
+        "purpose_en": "safes w/o key",
+        "icon": "/icons/items/mini_drill_1.webp"
+      }
+    ],
+    "loot": [],
+    "source": "ROB RUN Game & MetaForge"
+  },
+  {
+    "id": "convenience-store-downtown-north",
+    "name_ru": "Магазин у дома: север",
+    "name_en": "Convenience Store · Downtown · North",
+    "type": "mini_market",
+    "description": "A convenience store in the resort area of Looty Bay.",
+    "x": 3658.4,
+    "y": 1926.5,
+    "required_tools": [
+      {
+        "item_id": "room_key_10",
+        "name_ru": "Ключ от комнаты",
+        "name_en": "Room Key",
+        "role": "key",
+        "qty": 1,
+        "purpose_ru": "запертая комната",
+        "purpose_en": "locked room",
+        "icon": "/icons/items/room_key_10.webp"
+      },
+      {
+        "item_id": "safe_key_4",
+        "name_ru": "Ключ от сейфа",
+        "name_en": "Safe Key",
+        "role": "key",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейф",
+        "purpose_en": "safe",
+        "icon": "/icons/items/safe_key_4.webp"
+      },
+      {
+        "item_id": "mini_drill_1",
+        "name_ru": "Мини-бур",
+        "name_en": "Mini Drill",
+        "role": "tool",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейфы без ключа",
+        "purpose_en": "safes w/o key",
+        "icon": "/icons/items/mini_drill_1.webp"
+      }
+    ],
+    "loot": [],
+    "source": "ROB RUN Game & MetaForge"
+  },
+  {
+    "id": "gun-shop-east",
+    "name_ru": "Оружейный магазин: восток",
+    "name_en": "Gun Shop: East",
+    "type": "gun_shop",
+    "description": "The eastern branch of the Coastal Eagle gun shop with a large selection of weapons.",
+    "x": 3451.6,
+    "y": 3038.2,
+    "required_tools": [
+      {
+        "item_id": "room_key_3",
+        "name_ru": "Ключ от комнаты",
+        "name_en": "Room Key",
+        "role": "key",
+        "qty": 1,
+        "purpose_ru": "запертая комната",
+        "purpose_en": "locked room",
+        "icon": "/icons/items/room_key_3.webp"
+      },
+      {
+        "item_id": "mini_drill_1",
+        "name_ru": "Мини-бур",
+        "name_en": "Mini Drill",
+        "role": "tool",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейфы без ключа",
+        "purpose_en": "safes w/o key",
+        "icon": "/icons/items/mini_drill_1.webp"
+      }
+    ],
+    "loot": [],
+    "source": "ROB RUN Game & MetaForge"
+  },
+  {
+    "id": "gun-shop-west",
+    "name_ru": "Оружейный магазин: запад",
+    "name_en": "Gun Shop: West",
+    "type": "gun_shop",
+    "description": "The western branch of the Coastal Eagle gun shop with a large selection of weapons.",
+    "x": 1254.1,
+    "y": 2607.2,
+    "required_tools": [
+      {
+        "item_id": "room_key_1",
+        "name_ru": "Ключ от комнаты",
+        "name_en": "Room Key",
+        "role": "key",
+        "qty": 1,
+        "purpose_ru": "запертая комната",
+        "purpose_en": "locked room",
+        "icon": "/icons/items/room_key_1.webp"
+      },
+      {
+        "item_id": "mini_drill_1",
+        "name_ru": "Мини-бур",
+        "name_en": "Mini Drill",
+        "role": "tool",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейфы без ключа",
+        "purpose_en": "safes w/o key",
+        "icon": "/icons/items/mini_drill_1.webp"
+      }
+    ],
+    "loot": [],
+    "source": "ROB RUN Game & MetaForge"
+  },
+  {
+    "id": "pharmacy-downtown",
+    "name_ru": "Аптека: Даунтаун",
+    "name_en": "Pharmacy · Downtown",
+    "type": "pharmacy",
+    "description": "A branch of the major Looty Bay pharmacy chain in the resort area.",
+    "x": 3247.3,
+    "y": 2404.3,
+    "required_tools": [
+      {
+        "item_id": "room_key_8",
+        "name_ru": "Ключ от комнаты",
+        "name_en": "Room Key",
+        "role": "key",
+        "qty": 1,
+        "purpose_ru": "запертая комната",
+        "purpose_en": "locked room",
+        "icon": "/icons/items/room_key_8.webp"
+      },
+      {
+        "item_id": "safe_key_10",
+        "name_ru": "Ключ от сейфа",
+        "name_en": "Safe Key",
+        "role": "key",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейф",
+        "purpose_en": "safe",
+        "icon": "/icons/items/safe_key_10.webp"
+      },
+      {
+        "item_id": "mini_drill_1",
+        "name_ru": "Мини-бур",
+        "name_en": "Mini Drill",
+        "role": "tool",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейфы без ключа",
+        "purpose_en": "safes w/o key",
+        "icon": "/icons/items/mini_drill_1.webp"
+      }
+    ],
+    "loot": [],
+    "source": "ROB RUN Game & MetaForge"
+  },
+  {
+    "id": "cottage-no-5",
+    "name_ru": "Коттедж №5",
+    "name_en": "Cottage No. 5",
+    "type": "house",
+    "description": "A cottage in an elite neighborhood of Looty Bay.",
+    "x": 1272.9,
+    "y": 1311.2,
+    "required_tools": [
+      {
+        "item_id": "room_key_7",
+        "name_ru": "Ключ от комнаты",
+        "name_en": "Room Key",
+        "role": "key",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "комната (один из коттеджей)",
+        "purpose_en": "room (Loraine Hills cottage)",
+        "icon": "/icons/items/room_key_7.webp"
+      },
+      {
+        "item_id": "vip_key_3",
+        "name_ru": "ID-карта",
+        "name_en": "ID Card",
+        "role": "key",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "комната (один из коттеджей)",
+        "purpose_en": "room (Loraine Hills cottage)",
+        "icon": "/icons/items/vip_key_3.webp"
+      },
+      {
+        "item_id": "safe_key_14",
+        "name_ru": "Ключ от сейфа",
+        "name_en": "Safe Key",
+        "role": "key",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейф (один из коттеджей)",
+        "purpose_en": "safe (Loraine Hills cottage)",
+        "icon": "/icons/items/safe_key_14.webp"
+      },
+      {
+        "item_id": "mini_drill_1",
+        "name_ru": "Мини-бур",
+        "name_en": "Mini Drill",
+        "role": "tool",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейфы без ключа",
+        "purpose_en": "safes w/o key",
+        "icon": "/icons/items/mini_drill_1.webp"
+      }
+    ],
+    "loot": [],
+    "source": "ROB RUN Game & MetaForge"
+  },
+  {
+    "id": "nobles-mansion",
+    "name_ru": "Особняк аристократа",
+    "name_en": "Noble's Mansion",
+    "type": "mansion",
+    "description": "A luxurious and expensive mansion in an elite neighborhood.",
+    "x": 1100.7,
+    "y": 1249.6,
+    "required_tools": [
+      {
+        "item_id": "safe_key_7",
+        "name_ru": "Ключ от сейфа",
+        "name_en": "Safe Key",
+        "role": "key",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейф в особняке",
+        "purpose_en": "mansion safe",
+        "icon": "/icons/items/safe_key_7.webp"
+      },
+      {
+        "item_id": "mini_drill_1",
+        "name_ru": "Мини-бур",
+        "name_en": "Mini Drill",
+        "role": "tool",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейфы без ключа",
+        "purpose_en": "safes w/o key",
+        "icon": "/icons/items/mini_drill_1.webp"
+      }
+    ],
+    "loot": [],
+    "source": "ROB RUN Game & MetaForge"
+  },
+  {
+    "id": "elite-cottage",
+    "name_ru": "Элитный коттедж",
+    "name_en": "Elite Cottage",
+    "type": "mansion",
+    "description": "A house that embodies the highest standard of luxury and respectability.",
+    "x": 1288.3,
+    "y": 1140.7,
+    "required_tools": [
+      {
+        "item_id": "safe_key_14",
+        "name_ru": "Ключ от сейфа",
+        "name_en": "Safe Key",
+        "role": "key",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейф (один из коттеджей)",
+        "purpose_en": "safe (Loraine Hills cottage)",
+        "icon": "/icons/items/safe_key_14.webp"
+      },
+      {
+        "item_id": "mini_drill_1",
+        "name_ru": "Мини-бур",
+        "name_en": "Mini Drill",
+        "role": "tool",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейфы без ключа",
+        "purpose_en": "safes w/o key",
+        "icon": "/icons/items/mini_drill_1.webp"
+      }
+    ],
+    "loot": [],
+    "source": "ROB RUN Game & MetaForge"
+  },
+  {
+    "id": "cottage-no-4",
+    "name_ru": "Коттедж №4",
+    "name_en": "Cottage No. 4",
+    "type": "house",
+    "description": "A cottage in an elite neighborhood of Looty Bay.",
+    "x": 1410.8,
+    "y": 1353,
+    "required_tools": [
+      {
+        "item_id": "safe_key_14",
+        "name_ru": "Ключ от сейфа",
+        "name_en": "Safe Key",
+        "role": "key",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейф (один из коттеджей)",
+        "purpose_en": "safe (Loraine Hills cottage)",
+        "icon": "/icons/items/safe_key_14.webp"
+      },
+      {
+        "item_id": "mini_drill_1",
+        "name_ru": "Мини-бур",
+        "name_en": "Mini Drill",
+        "role": "tool",
+        "qty": 1,
+        "optional": true,
+        "purpose_ru": "сейфы без ключа",
+        "purpose_en": "safes w/o key",
+        "icon": "/icons/items/mini_drill_1.webp"
+      }
+    ],
+    "loot": [],
+    "source": "ROB RUN Game & MetaForge"
+  }
+]

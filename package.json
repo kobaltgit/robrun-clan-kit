@@ -1,0 +1,32 @@
+{
+  "name": "robrun-clan-kit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Self-hosted closed clan headquarters & Discord bot for ROB RUN clans",
+  "license": "MIT",
+  "packageManager": "pnpm@12.6.0",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "pnpm -r --parallel dev",
+    "dev:web": "pnpm --filter @robrun/web dev",
+    "dev:bot": "pnpm --filter @robrun/bot dev",
+    "build": "pnpm --filter @robrun/shared build && pnpm --filter @robrun/db build && pnpm --filter @robrun/bot build && pnpm --filter @robrun/web build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm --filter @robrun/shared test && pnpm --filter @robrun/db test",
+    "db:generate": "pnpm --filter @robrun/db generate",
+    "db:migrate": "pnpm --filter @robrun/db migrate",
+    "data:sync": "tsx scripts/sync-data.ts",
+    "data:validate": "tsx scripts/validate-data.ts",
+    "data:tiles": "tsx scripts/tile-maps.ts",
+    "data:icons": "tsx scripts/sync-icons.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "sharp": "^0.35.6",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vitest": "^3.1.1"
+  }
+}

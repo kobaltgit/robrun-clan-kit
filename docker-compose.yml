@@ -1,0 +1,74 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-robrun}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-robrun_dev_password}
+      POSTGRES_DB: ${POSTGRES_DB:-robrun}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-robrun} -d ${POSTGRES_DB:-robrun}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  web:
+    build:
+      context: .
+      dockerfile: apps/web/Dockerfile
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    ports:
+      - "${WEB_PORT:-3000}:3000"
+    environment:
+      NODE_ENV: production
+      PORT: "3000"
+      HOSTNAME: "0.0.0.0"
+      APP_URL: ${APP_URL:-http://localhost:3000}
+      DATABASE_URL: ${DATABASE_URL:-postgresql://robrun:robrun_dev_password@postgres:5432/robrun}
+      SESSION_SECRET: ${SESSION_SECRET}
+      INTERNAL_BRIDGE_SECRET: ${INTERNAL_BRIDGE_SECRET}
+      BOT_BRIDGE_URL: http://bot:3001
+      DISCORD_CLIENT_ID: ${DISCORD_CLIENT_ID}
+      DISCORD_CLIENT_SECRET: ${DISCORD_CLIENT_SECRET}
+      DISCORD_BOT_TOKEN: ${DISCORD_BOT_TOKEN}
+      DISCORD_GUILD_ID: ${DISCORD_GUILD_ID}
+      GAME_DATA_DIR: /app/data
+    volumes:
+      - ./data:/app/data:ro
+      - ./apps/web/public/tiles:/app/apps/web/public/tiles:ro
+      - ./apps/web/public/maps:/app/apps/web/public/maps:ro
+      - ./apps/web/public/icons:/app/apps/web/public/icons:ro
+
+  bot:
+    build:
+      context: .
+      dockerfile: apps/bot/Dockerfile
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    expose:
+      - "3001"
+    environment:
+      NODE_ENV: production
+      APP_URL: ${APP_URL:-http://localhost:3000}
+      DATABASE_URL: ${DATABASE_URL:-postgresql://robrun:robrun_dev_password@postgres:5432/robrun}
+      INTERNAL_BRIDGE_SECRET: ${INTERNAL_BRIDGE_SECRET}
+      INTERNAL_BRIDGE_PORT: "3001"
+      DISCORD_CLIENT_ID: ${DISCORD_CLIENT_ID}
+      DISCORD_BOT_TOKEN: ${DISCORD_BOT_TOKEN}
+      DISCORD_GUILD_ID: ${DISCORD_GUILD_ID}
+      TWITCH_CLIENT_ID: ${TWITCH_CLIENT_ID:-}
+      TWITCH_CLIENT_SECRET: ${TWITCH_CLIENT_SECRET:-}
+      YOUTUBE_API_KEY: ${YOUTUBE_API_KEY:-}
+      GAME_DATA_DIR: /app/data
+    volumes:
+      - ./data:/app/data:ro
+
+volumes:
+  pgdata:

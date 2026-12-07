@@ -1,0 +1,6588 @@
+[
+  {
+    "id": "fukurou_tensa",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Fukurou Tensa",
+    "name_en": "Fukurou Tensa",
+    "category": "custom_node_cars",
+    "unlock_cost_usd": 50000,
+    "buy_usd": 200000,
+    "years_required": 0,
+    "prerequisites": [],
+    "unlocks": [
+      "royal_e",
+      "car_engine_cooling_1",
+      "car_ecu_1",
+      "car_steering_rack_1"
+    ],
+    "x": -900,
+    "y": 360,
+    "size": "2 × 2",
+    "fence_price_min_usd": 80000,
+    "fence_price_max_usd": 120000,
+    "stats": [
+      [
+        "Top speed",
+        "30"
+      ],
+      [
+        "Acceleration",
+        "40"
+      ],
+      [
+        "Handling",
+        "30"
+      ],
+      [
+        "Inventory rows",
+        "2"
+      ],
+      [
+        "Row upgrade slots",
+        "1"
+      ],
+      [
+        "Cargo slots",
+        "1"
+      ],
+      [
+        "Cargo upgrade slots",
+        "1"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/fukurou_tensa.webp"
+  },
+  {
+    "id": "car_suspension_2",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Гоночный диск",
+    "name_en": "Racing Rotor",
+    "category": "custom_node_cars",
+    "unlock_cost_usd": 100000,
+    "buy_usd": 61500,
+    "years_required": 75,
+    "prerequisites": [
+      "car_steering_rack_1"
+    ],
+    "unlocks": [],
+    "x": -1380,
+    "y": 900,
+    "size": "2 × 2",
+    "fence_price_min_usd": 24600,
+    "fence_price_max_usd": 36900,
+    "stats": [
+      [
+        "Affects",
+        "Handling"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/car_suspension_2.webp"
+  },
+  {
+    "id": "car_steering_rack_1",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Рулевая рейка",
+    "name_en": "Steering Rack",
+    "category": "custom_node_cars",
+    "unlock_cost_usd": 100000,
+    "buy_usd": 68000,
+    "years_required": 0,
+    "prerequisites": [
+      "fukurou_tensa"
+    ],
+    "unlocks": [
+      "car_steering_rack_2",
+      "car_suspension_2"
+    ],
+    "x": -1260,
+    "y": 720,
+    "size": "1 × 2",
+    "fence_price_min_usd": 27200,
+    "fence_price_max_usd": 40800,
+    "stats": [
+      [
+        "Affects",
+        "Handling"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/car_steering_rack_1.webp"
+  },
+  {
+    "id": "car_steering_rack_2",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "Усиленная рулевая рейка",
+    "name_en": "Reinforced Steering Rack",
+    "category": "custom_node_cars",
+    "unlock_cost_usd": 220000,
+    "buy_usd": 270000,
+    "years_required": 0,
+    "prerequisites": [
+      "car_steering_rack_1"
+    ],
+    "unlocks": [],
+    "x": -1260,
+    "y": 1080,
+    "size": "1 × 2",
+    "fence_price_min_usd": 108000,
+    "fence_price_max_usd": 162000,
+    "stats": [
+      [
+        "Affects",
+        "Handling"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/car_steering_rack_2.webp"
+  },
+  {
+    "id": "car_ecu_1",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "ECU",
+    "name_en": "ECU",
+    "category": "custom_node_cars",
+    "unlock_cost_usd": 30000,
+    "buy_usd": 14000,
+    "years_required": 0,
+    "prerequisites": [
+      "fukurou_tensa"
+    ],
+    "unlocks": [
+      "car_ecu_2"
+    ],
+    "x": -1140,
+    "y": 540,
+    "size": "2 × 1",
+    "fence_price_min_usd": 5600,
+    "fence_price_max_usd": 8400,
+    "stats": [
+      [
+        "Affects",
+        "Top speed"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/car_ecu_1.webp"
+  },
+  {
+    "id": "car_ecu_2",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Улучшенный ECU",
+    "name_en": "Improved ECU",
+    "category": "custom_node_cars",
+    "unlock_cost_usd": 160000,
+    "buy_usd": 75000,
+    "years_required": 0,
+    "prerequisites": [
+      "car_ecu_1"
+    ],
+    "unlocks": [
+      "car_ecu_3"
+    ],
+    "x": -1140,
+    "y": 900,
+    "size": "2 × 1",
+    "fence_price_min_usd": 30000,
+    "fence_price_max_usd": 45000,
+    "stats": [
+      [
+        "Affects",
+        "Top speed"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/car_ecu_2.webp"
+  },
+  {
+    "id": "car_ecu_3",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "Высокопроизводительный ECU",
+    "name_en": "High-performance ECU",
+    "category": "custom_node_cars",
+    "unlock_cost_usd": 260000,
+    "buy_usd": 330000,
+    "years_required": 0,
+    "prerequisites": [
+      "car_ecu_2"
+    ],
+    "unlocks": [],
+    "x": -1140,
+    "y": 1080,
+    "size": "2 × 1",
+    "fence_price_min_usd": 132000,
+    "fence_price_max_usd": 198000,
+    "stats": [
+      [
+        "Affects",
+        "Top speed"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/car_ecu_3.webp"
+  },
+  {
+    "id": "royal_e",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Royal E",
+    "name_en": "Royal E",
+    "category": "custom_node_cars",
+    "unlock_cost_usd": 200000,
+    "buy_usd": 1000000,
+    "years_required": 0,
+    "prerequisites": [
+      "fukurou_tensa"
+    ],
+    "unlocks": [
+      "car_turbocharger_1",
+      "longhorn_wild"
+    ],
+    "x": -900,
+    "y": 720,
+    "size": "2 × 2",
+    "fence_price_min_usd": 400000,
+    "fence_price_max_usd": 600000,
+    "stats": [
+      [
+        "Top speed",
+        "62"
+      ],
+      [
+        "Acceleration",
+        "70"
+      ],
+      [
+        "Handling",
+        "50"
+      ],
+      [
+        "Inventory rows",
+        "3"
+      ],
+      [
+        "Row upgrade slots",
+        "1"
+      ],
+      [
+        "Cargo slots",
+        "2"
+      ],
+      [
+        "Cargo upgrade slots",
+        "1"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/royal_e.webp"
+  },
+  {
+    "id": "longhorn_wild",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "Longhorn Wild",
+    "name_en": "Longhorn Wild",
+    "category": "custom_node_cars",
+    "unlock_cost_usd": 500000,
+    "buy_usd": 4500000,
+    "years_required": 0,
+    "prerequisites": [
+      "royal_e"
+    ],
+    "unlocks": [
+      "buletti_soltempra"
+    ],
+    "x": -900,
+    "y": 1080,
+    "size": "2 × 2",
+    "fence_price_min_usd": 1800000,
+    "fence_price_max_usd": 2700000,
+    "stats": [
+      [
+        "Top speed",
+        "75"
+      ],
+      [
+        "Acceleration",
+        "90"
+      ],
+      [
+        "Handling",
+        "20"
+      ],
+      [
+        "Inventory rows",
+        "3"
+      ],
+      [
+        "Row upgrade slots",
+        "1"
+      ],
+      [
+        "Cargo slots",
+        "1"
+      ],
+      [
+        "Cargo upgrade slots",
+        "1"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/longhorn_wild.webp"
+  },
+  {
+    "id": "buletti_soltempra",
+    "tier": 3,
+    "rarity": 6,
+    "name_ru": "Buletti Soltempra",
+    "name_en": "Buletti Soltempra",
+    "category": "custom_node_cars",
+    "unlock_cost_usd": 2000000,
+    "buy_usd": 10000000,
+    "years_required": 0,
+    "prerequisites": [
+      "longhorn_wild"
+    ],
+    "unlocks": [],
+    "x": -900,
+    "y": 1260,
+    "size": "2 × 2",
+    "fence_price_min_usd": 4000000,
+    "fence_price_max_usd": 6000000,
+    "stats": [
+      [
+        "Top speed",
+        "90"
+      ],
+      [
+        "Acceleration",
+        "95"
+      ],
+      [
+        "Handling",
+        "40"
+      ],
+      [
+        "Inventory rows",
+        "2"
+      ],
+      [
+        "Row upgrade slots",
+        "1"
+      ],
+      [
+        "Cargo slots",
+        "0"
+      ],
+      [
+        "Cargo upgrade slots",
+        "0"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/buletti_soltempra.webp"
+  },
+  {
+    "id": "car_turbocharger_1",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Турбокомплект",
+    "name_en": "Turbo Kit",
+    "category": "custom_node_cars",
+    "unlock_cost_usd": 110000,
+    "buy_usd": 79500,
+    "years_required": 0,
+    "prerequisites": [
+      "royal_e"
+    ],
+    "unlocks": [
+      "car_turbocharger_2"
+    ],
+    "x": -780,
+    "y": 900,
+    "size": "2 × 1",
+    "fence_price_min_usd": 31800,
+    "fence_price_max_usd": 47700,
+    "stats": [
+      [
+        "Affects",
+        "Acceleration"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/car_turbocharger_1.webp"
+  },
+  {
+    "id": "car_turbocharger_2",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "Улучшенный турбокомплект",
+    "name_en": "Improved Turbo Kit",
+    "category": "custom_node_cars",
+    "unlock_cost_usd": 210000,
+    "buy_usd": 238000,
+    "years_required": 0,
+    "prerequisites": [
+      "car_turbocharger_1"
+    ],
+    "unlocks": [],
+    "x": -780,
+    "y": 1080,
+    "size": "2 × 1",
+    "fence_price_min_usd": 95200,
+    "fence_price_max_usd": 142800,
+    "stats": [
+      [
+        "Affects",
+        "Acceleration"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/car_turbocharger_2.webp"
+  },
+  {
+    "id": "car_engine_cooling_1",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Интеркулер",
+    "name_en": "Intercooler",
+    "category": "custom_node_cars",
+    "unlock_cost_usd": 120000,
+    "buy_usd": 72000,
+    "years_required": 0,
+    "prerequisites": [
+      "fukurou_tensa"
+    ],
+    "unlocks": [
+      "car_engine_cooling_2"
+    ],
+    "x": -1020,
+    "y": 900,
+    "size": "2 × 1",
+    "fence_price_min_usd": 28800,
+    "fence_price_max_usd": 43200,
+    "stats": [
+      [
+        "Affects",
+        "Acceleration"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/car_engine_cooling_1.webp"
+  },
+  {
+    "id": "car_engine_cooling_2",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "Улучшенный интеркулер",
+    "name_en": "Improved Intercooler",
+    "category": "custom_node_cars",
+    "unlock_cost_usd": 200000,
+    "buy_usd": 270000,
+    "years_required": 0,
+    "prerequisites": [
+      "car_engine_cooling_1"
+    ],
+    "unlocks": [],
+    "x": -1020,
+    "y": 1080,
+    "size": "2 × 1",
+    "fence_price_min_usd": 108000,
+    "fence_price_max_usd": 162000,
+    "stats": [
+      [
+        "Affects",
+        "Acceleration"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/car_engine_cooling_2.webp"
+  },
+  {
+    "id": "longhorn_van",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Longhorn Van",
+    "name_en": "Longhorn Van",
+    "category": "custom_node_cars",
+    "unlock_cost_usd": 50000,
+    "buy_usd": 180000,
+    "years_required": 0,
+    "prerequisites": [],
+    "unlocks": [
+      "car_inventory_1",
+      "longhorn_titan"
+    ],
+    "x": -420,
+    "y": 360,
+    "size": "2 × 2",
+    "fence_price_min_usd": 72000,
+    "fence_price_max_usd": 108000,
+    "stats": [
+      [
+        "Top speed",
+        "30"
+      ],
+      [
+        "Acceleration",
+        "20"
+      ],
+      [
+        "Handling",
+        "30"
+      ],
+      [
+        "Inventory rows",
+        "8"
+      ],
+      [
+        "Row upgrade slots",
+        "2"
+      ],
+      [
+        "Cargo slots",
+        "6"
+      ],
+      [
+        "Cargo upgrade slots",
+        "3"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/longhorn_van.webp"
+  },
+  {
+    "id": "longhorn_titan",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Longhorn Titan",
+    "name_en": "Longhorn Titan",
+    "category": "custom_node_cars",
+    "unlock_cost_usd": 200000,
+    "buy_usd": 900000,
+    "years_required": 0,
+    "prerequisites": [
+      "longhorn_van"
+    ],
+    "unlocks": [
+      "car_police_radio_1",
+      "car_cargo_1",
+      "royal_j"
+    ],
+    "x": -420,
+    "y": 720,
+    "size": "2 × 2",
+    "fence_price_min_usd": 360000,
+    "fence_price_max_usd": 540000,
+    "stats": [
+      [
+        "Top speed",
+        "55"
+      ],
+      [
+        "Acceleration",
+        "45"
+      ],
+      [
+        "Handling",
+        "60"
+      ],
+      [
+        "Inventory rows",
+        "6"
+      ],
+      [
+        "Row upgrade slots",
+        "2"
+      ],
+      [
+        "Cargo slots",
+        "6"
+      ],
+      [
+        "Cargo upgrade slots",
+        "1"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/longhorn_titan.webp"
+  },
+  {
+    "id": "royal_j",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "Royal J",
+    "name_en": "Royal J",
+    "category": "custom_node_cars",
+    "unlock_cost_usd": 500000,
+    "buy_usd": 4000000,
+    "years_required": 0,
+    "prerequisites": [
+      "longhorn_titan"
+    ],
+    "unlocks": [],
+    "x": -660,
+    "y": 1080,
+    "size": "2 × 2",
+    "fence_price_min_usd": 1600000,
+    "fence_price_max_usd": 2400000,
+    "stats": [
+      [
+        "Top speed",
+        "65"
+      ],
+      [
+        "Acceleration",
+        "85"
+      ],
+      [
+        "Handling",
+        "60"
+      ],
+      [
+        "Inventory rows",
+        "6"
+      ],
+      [
+        "Row upgrade slots",
+        "3"
+      ],
+      [
+        "Cargo slots",
+        "4"
+      ],
+      [
+        "Cargo upgrade slots",
+        "2"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/royal_j.webp"
+  },
+  {
+    "id": "car_police_radio_1",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "Полицейское радио",
+    "name_en": "Police Radio",
+    "category": "custom_node_cars",
+    "unlock_cost_usd": 200000,
+    "buy_usd": 300000,
+    "years_required": 275,
+    "prerequisites": [
+      "longhorn_titan"
+    ],
+    "unlocks": [],
+    "x": -420,
+    "y": 1080,
+    "size": "2 × 1",
+    "fence_price_min_usd": 120000,
+    "fence_price_max_usd": 180000,
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/car_police_radio_1.webp"
+  },
+  {
+    "id": "car_inventory_1",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Багажные сумки",
+    "name_en": "Trunk Bags",
+    "category": "custom_node_cars",
+    "unlock_cost_usd": 20000,
+    "buy_usd": 1200,
+    "years_required": 0,
+    "prerequisites": [
+      "longhorn_van"
+    ],
+    "unlocks": [
+      "car_inventory_2"
+    ],
+    "x": -300,
+    "y": 540,
+    "size": "2 × 2",
+    "fence_price_min_usd": 480,
+    "fence_price_max_usd": 720,
+    "stats": [
+      [
+        "Extra trunk rows",
+        "1"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/car_inventory_1.webp"
+  },
+  {
+    "id": "car_inventory_2",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Увеличенные багажные сумки",
+    "name_en": "Large Trunk Bags",
+    "category": "custom_node_cars",
+    "unlock_cost_usd": 130000,
+    "buy_usd": 70500,
+    "years_required": 0,
+    "prerequisites": [
+      "car_inventory_1"
+    ],
+    "unlocks": [
+      "car_inventory_3"
+    ],
+    "x": -300,
+    "y": 900,
+    "size": "2 × 2",
+    "fence_price_min_usd": 28200,
+    "fence_price_max_usd": 42300,
+    "stats": [
+      [
+        "Extra trunk rows",
+        "2"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/car_inventory_2.webp"
+  },
+  {
+    "id": "car_inventory_3",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "Вместительные багажные сумки",
+    "name_en": "Spacious Trunk Bags",
+    "category": "custom_node_cars",
+    "unlock_cost_usd": 220000,
+    "buy_usd": 270000,
+    "years_required": 0,
+    "prerequisites": [
+      "car_inventory_2"
+    ],
+    "unlocks": [],
+    "x": -300,
+    "y": 1080,
+    "size": "2 × 2",
+    "fence_price_min_usd": 108000,
+    "fence_price_max_usd": 162000,
+    "stats": [
+      [
+        "Extra trunk rows",
+        "3"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/car_inventory_3.webp"
+  },
+  {
+    "id": "car_cargo_1",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Багажный каркас",
+    "name_en": "Cargo Rack",
+    "category": "custom_node_cars",
+    "unlock_cost_usd": 150000,
+    "buy_usd": 86500,
+    "years_required": 0,
+    "prerequisites": [
+      "longhorn_titan"
+    ],
+    "unlocks": [
+      "car_cargo_2"
+    ],
+    "x": -540,
+    "y": 900,
+    "size": "2 × 2",
+    "fence_price_min_usd": 34600,
+    "fence_price_max_usd": 51900,
+    "stats": [
+      [
+        "Extra cargo slots",
+        "1"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/car_cargo_1.webp"
+  },
+  {
+    "id": "car_cargo_2",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "Усиленный багажный каркас",
+    "name_en": "Reinforced Cargo Rack",
+    "category": "custom_node_cars",
+    "unlock_cost_usd": 250000,
+    "buy_usd": 350000,
+    "years_required": 0,
+    "prerequisites": [
+      "car_cargo_1"
+    ],
+    "unlocks": [],
+    "x": -540,
+    "y": 1080,
+    "size": "2 × 2",
+    "fence_price_min_usd": 140000,
+    "fence_price_max_usd": 210000,
+    "stats": [
+      [
+        "Extra cargo slots",
+        "2"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/car_cargo_2.webp"
+  },
+  {
+    "id": "romanov_r8",
+    "tier": 3,
+    "rarity": 6,
+    "name_ru": "Romanov R8",
+    "name_en": "Romanov R8",
+    "category": "custom_node_cars",
+    "unlock_cost_usd": 2000000,
+    "buy_usd": 10000000,
+    "years_required": 0,
+    "prerequisites": [],
+    "unlocks": [],
+    "x": -1500,
+    "y": 1260,
+    "size": "2 × 2",
+    "fence_price_min_usd": 4000000,
+    "fence_price_max_usd": 6000000,
+    "stats": [
+      [
+        "Top speed",
+        "75"
+      ],
+      [
+        "Handling",
+        "30"
+      ],
+      [
+        "Top speed (config)",
+        "35"
+      ],
+      [
+        "Climb speed",
+        "35"
+      ],
+      [
+        "Descent speed",
+        "15"
+      ],
+      [
+        "Mass",
+        "780"
+      ],
+      [
+        "Ceiling (soft / hard)",
+        "175 / 210"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/romanov_r8.webp"
+  },
+  {
+    "id": "action_camera_1_cumulative",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Экшн-камера",
+    "name_en": "Action Camera",
+    "category": "custom_node_gadjets",
+    "unlock_cost_usd": 5000,
+    "buy_usd": 15000,
+    "years_required": 0,
+    "prerequisites": [],
+    "unlocks": [
+      "cargo_manifest_2_cumulative",
+      "action_camera_2_cumulative",
+      "tablet_1_cumulative"
+    ],
+    "x": 2520,
+    "y": -360,
+    "size": "2 × 1",
+    "fence_price_min_usd": 1500,
+    "fence_price_max_usd": 2250,
+    "stats": [
+      [
+        "Points needed to fill",
+        "40"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/action_camera_1_cumulative.webp"
+  },
+  {
+    "id": "tablet_1_cumulative",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Кодовый планшет",
+    "name_en": "Code Tablet",
+    "category": "custom_node_gadjets",
+    "unlock_cost_usd": 25000,
+    "buy_usd": 20000,
+    "years_required": 0,
+    "prerequisites": [
+      "action_camera_1_cumulative"
+    ],
+    "unlocks": [
+      "usb_1_cumulative"
+    ],
+    "x": 2640,
+    "y": -720,
+    "size": "2 × 1",
+    "fence_price_min_usd": 2000,
+    "fence_price_max_usd": 3000,
+    "stats": [
+      [
+        "Points needed to fill",
+        "4"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/tablet_1_cumulative.webp"
+  },
+  {
+    "id": "usb_1_cumulative",
+    "tier": 2,
+    "rarity": 5,
+    "name_ru": "USB-взломщик",
+    "name_en": "USB Hacking Tool",
+    "category": "custom_node_gadjets",
+    "unlock_cost_usd": 50000,
+    "buy_usd": 50000,
+    "years_required": 0,
+    "prerequisites": [
+      "tablet_1_cumulative"
+    ],
+    "unlocks": [
+      "deposit_box_1_cumulative"
+    ],
+    "x": 2640,
+    "y": -900,
+    "size": "1 × 1",
+    "fence_price_min_usd": 5000,
+    "fence_price_max_usd": 7500,
+    "stats": [
+      [
+        "Points needed to fill",
+        "5"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/usb_1_cumulative.webp"
+  },
+  {
+    "id": "lockpick_1",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Отмычка",
+    "name_en": "Lockpick",
+    "category": "custom_node_gadjets",
+    "unlock_cost_usd": 5000,
+    "buy_usd": 99,
+    "years_required": 0,
+    "prerequisites": [],
+    "unlocks": [
+      "storage_lockpick_1",
+      "mini_drill_1"
+    ],
+    "x": 2760,
+    "y": -360,
+    "size": "1 × 1",
+    "fence_price_min_usd": 40,
+    "fence_price_max_usd": 60,
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/lockpick_1.webp"
+  },
+  {
+    "id": "storage_lockpick_1",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Мастер-ключ",
+    "name_en": "Master Key",
+    "category": "custom_node_gadjets",
+    "unlock_cost_usd": 50000,
+    "buy_usd": 55000,
+    "years_required": 0,
+    "prerequisites": [
+      "lockpick_1"
+    ],
+    "unlocks": [],
+    "x": 2760,
+    "y": -540,
+    "size": "1 × 1",
+    "fence_price_min_usd": 22000,
+    "fence_price_max_usd": 33000,
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/storage_lockpick_1.webp"
+  },
+  {
+    "id": "mini_drill_1",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Мини-бур",
+    "name_en": "Mini Drill",
+    "category": "custom_node_gadjets",
+    "unlock_cost_usd": 100000,
+    "buy_usd": 18000,
+    "years_required": 0,
+    "prerequisites": [
+      "lockpick_1"
+    ],
+    "unlocks": [],
+    "x": 2880,
+    "y": -540,
+    "size": "2 × 2",
+    "fence_price_min_usd": 7200,
+    "fence_price_max_usd": 10800,
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/mini_drill_1.webp"
+  },
+  {
+    "id": "deposit_box_1_cumulative",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "Ключи от банковских ячеек",
+    "name_en": "Deposit Box Keys",
+    "category": "custom_node_gadjets",
+    "unlock_cost_usd": 100000,
+    "buy_usd": 100000,
+    "years_required": 0,
+    "prerequisites": [
+      "usb_1_cumulative"
+    ],
+    "unlocks": [],
+    "x": 2640,
+    "y": -1080,
+    "size": "1 × 1",
+    "fence_price_min_usd": 10000,
+    "fence_price_max_usd": 15000,
+    "stats": [
+      [
+        "Points needed to fill",
+        "60"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/deposit_box_1_cumulative.webp"
+  },
+  {
+    "id": "plot_sale_1",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Документ на участок",
+    "name_en": "Land Plot Title",
+    "category": "custom_node_documents",
+    "unlock_cost_usd": 50000,
+    "buy_usd": 100000,
+    "years_required": 0,
+    "prerequisites": [],
+    "unlocks": [
+      "plot_sale_2"
+    ],
+    "x": -1260,
+    "y": -360,
+    "size": "2 × 2",
+    "fence_price_min_usd": 40000,
+    "fence_price_max_usd": 60000,
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/plot_sale_1.webp"
+  },
+  {
+    "id": "plot_sale_2",
+    "tier": 1,
+    "rarity": 4,
+    "name_ru": "Документ на участок",
+    "name_en": "Land Plot Title",
+    "category": "custom_node_documents",
+    "unlock_cost_usd": 200000,
+    "buy_usd": 800000,
+    "years_required": 0,
+    "prerequisites": [
+      "plot_sale_1"
+    ],
+    "unlocks": [
+      "plot_sale_3"
+    ],
+    "x": -1260,
+    "y": -540,
+    "size": "2 × 2",
+    "fence_price_min_usd": 320000,
+    "fence_price_max_usd": 480000,
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/plot_sale_2.webp"
+  },
+  {
+    "id": "plot_sale_3",
+    "tier": 2,
+    "rarity": 5,
+    "name_ru": "Документ на участок",
+    "name_en": "Land Plot Title",
+    "category": "custom_node_documents",
+    "unlock_cost_usd": 1000000,
+    "buy_usd": 2000000,
+    "years_required": 0,
+    "prerequisites": [
+      "plot_sale_2"
+    ],
+    "unlocks": [],
+    "x": -1260,
+    "y": -720,
+    "size": "2 × 2",
+    "fence_price_min_usd": 800000,
+    "fence_price_max_usd": 1200000,
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/plot_sale_3.webp"
+  },
+  {
+    "id": "settlement_sale_1",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Документ на поселение",
+    "name_en": "Settlement Title",
+    "category": "custom_node_documents",
+    "unlock_cost_usd": 100000,
+    "buy_usd": 200000,
+    "years_required": 0,
+    "prerequisites": [],
+    "unlocks": [
+      "settlement_sale_2"
+    ],
+    "x": -1380,
+    "y": -360,
+    "size": "2 × 2",
+    "fence_price_min_usd": 80000,
+    "fence_price_max_usd": 120000,
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/settlement_sale_1.webp"
+  },
+  {
+    "id": "settlement_sale_2",
+    "tier": 1,
+    "rarity": 4,
+    "name_ru": "Settlement Title",
+    "name_en": "Settlement Title",
+    "category": "custom_node_documents",
+    "unlock_cost_usd": 500000,
+    "buy_usd": 2000000,
+    "years_required": 0,
+    "prerequisites": [
+      "settlement_sale_1"
+    ],
+    "unlocks": [
+      "settlement_sale_3"
+    ],
+    "x": -1380,
+    "y": -540,
+    "size": "2 × 2",
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/settlement_sale_2.webp"
+  },
+  {
+    "id": "settlement_sale_3",
+    "tier": 2,
+    "rarity": 5,
+    "name_ru": "Settlement Title",
+    "name_en": "Settlement Title",
+    "category": "custom_node_documents",
+    "unlock_cost_usd": 2000000,
+    "buy_usd": 6000000,
+    "years_required": 0,
+    "prerequisites": [
+      "settlement_sale_2"
+    ],
+    "unlocks": [],
+    "x": -1380,
+    "y": -720,
+    "size": "2 × 2",
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/settlement_sale_3.webp"
+  },
+  {
+    "id": "dp9_m1",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "DP-9 Mk1",
+    "name_en": "DP-9 Mk1",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 0,
+    "buy_usd": 300,
+    "years_required": 0,
+    "prerequisites": [],
+    "unlocks": [
+      "dp9_m2",
+      "lbr44_m1"
+    ],
+    "x": 300,
+    "y": 360,
+    "size": "2 × 1",
+    "fence_price_min_usd": 120,
+    "fence_price_max_usd": 180,
+    "stats": [
+      [
+        "Damage",
+        "18"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "333 rounds/min"
+      ],
+      [
+        "Magazine",
+        "14 rounds"
+      ],
+      [
+        "Full damage range",
+        "20"
+      ],
+      [
+        "Reload",
+        "2.2 s"
+      ],
+      [
+        "Aiming",
+        "0.2 s"
+      ],
+      [
+        "Draw",
+        "0.25 s"
+      ],
+      [
+        "DPS",
+        "100"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/dp9_m1.webp"
+  },
+  {
+    "id": "dp9_m2",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "DP-9 Mk2",
+    "name_en": "DP-9 Mk2",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 25000,
+    "buy_usd": 300,
+    "years_required": 0,
+    "prerequisites": [
+      "dp9_m1"
+    ],
+    "unlocks": [],
+    "x": 180,
+    "y": 540,
+    "size": "2 × 1",
+    "stats": [
+      [
+        "Damage",
+        "18"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "333 rounds/min"
+      ],
+      [
+        "Magazine",
+        "14 rounds"
+      ],
+      [
+        "Full damage range",
+        "20"
+      ],
+      [
+        "Reload",
+        "2.2 s"
+      ],
+      [
+        "Aiming",
+        "0.15 s"
+      ],
+      [
+        "Draw",
+        "0.25 s"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/dp9_m2.webp"
+  },
+  {
+    "id": "lbr44_m1",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "LBR-44 Mk1",
+    "name_en": "LBR-44 Mk1",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 100000,
+    "buy_usd": 20000,
+    "years_required": 0,
+    "prerequisites": [
+      "dp9_m1"
+    ],
+    "unlocks": [
+      "vulture50_m1",
+      "lbr44_m2"
+    ],
+    "x": 300,
+    "y": 540,
+    "size": "2 × 1",
+    "fence_price_min_usd": 8000,
+    "fence_price_max_usd": 12000,
+    "stats": [
+      [
+        "Damage",
+        "34"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "200 rounds/min"
+      ],
+      [
+        "Magazine",
+        "6 rounds"
+      ],
+      [
+        "Full damage range",
+        "35"
+      ],
+      [
+        "Reload",
+        "2.5 s"
+      ],
+      [
+        "Aiming",
+        "0.2 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ],
+      [
+        "DPS",
+        "113"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/lbr44_m1.webp"
+  },
+  {
+    "id": "lbr44_m2",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "LBR-44 Mk2",
+    "name_en": "LBR-44 Mk2",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 200000,
+    "buy_usd": 20000,
+    "years_required": 0,
+    "prerequisites": [
+      "lbr44_m1"
+    ],
+    "unlocks": [],
+    "x": 420,
+    "y": 720,
+    "size": "2 × 1",
+    "stats": [
+      [
+        "Damage",
+        "34"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "200 rounds/min"
+      ],
+      [
+        "Magazine",
+        "6 rounds"
+      ],
+      [
+        "Full damage range",
+        "35"
+      ],
+      [
+        "Reload",
+        "2.5 s"
+      ],
+      [
+        "Aiming",
+        "0.15 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/lbr44_m2.webp"
+  },
+  {
+    "id": "vulture50_m1",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "Vulture 50 Mk1",
+    "name_en": "Vulture 50 Mk1",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 300000,
+    "buy_usd": 50000,
+    "years_required": 0,
+    "prerequisites": [
+      "lbr44_m1"
+    ],
+    "unlocks": [
+      "vulture50_m2"
+    ],
+    "x": 300,
+    "y": 720,
+    "size": "2 × 1",
+    "stats": [
+      [
+        "Damage",
+        "36"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "240 rounds/min"
+      ],
+      [
+        "Magazine",
+        "7 rounds"
+      ],
+      [
+        "Full damage range",
+        "40"
+      ],
+      [
+        "Reload",
+        "2.3 s"
+      ],
+      [
+        "Aiming",
+        "0.2 s"
+      ],
+      [
+        "Draw",
+        "0.25 s"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/vulture50_m1.webp"
+  },
+  {
+    "id": "vulture50_m2",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "Vulture 50 Mk2",
+    "name_en": "Vulture 50 Mk2",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 600000,
+    "buy_usd": 50000,
+    "years_required": 0,
+    "prerequisites": [
+      "vulture50_m1"
+    ],
+    "unlocks": [],
+    "x": 300,
+    "y": 900,
+    "size": "2 × 1",
+    "stats": [
+      [
+        "Damage",
+        "36"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "240 rounds/min"
+      ],
+      [
+        "Magazine",
+        "7 rounds"
+      ],
+      [
+        "Full damage range",
+        "40"
+      ],
+      [
+        "Reload",
+        "2.3 s"
+      ],
+      [
+        "Aiming",
+        "0.15 s"
+      ],
+      [
+        "Draw",
+        "0.25 s"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/vulture50_m2.webp"
+  },
+  {
+    "id": "harris500_m1",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Harris 500 Mk1",
+    "name_en": "Harris 500 Mk1",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 15000,
+    "buy_usd": 3500,
+    "years_required": 0,
+    "prerequisites": [],
+    "unlocks": [
+      "ordr12_m1",
+      "harris500_m2"
+    ],
+    "x": 660,
+    "y": 360,
+    "size": "4 × 1",
+    "fence_price_min_usd": 1400,
+    "fence_price_max_usd": 2100,
+    "stats": [
+      [
+        "Damage",
+        "9"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "120 rounds/min"
+      ],
+      [
+        "Magazine",
+        "5 rounds"
+      ],
+      [
+        "Full damage range",
+        "7"
+      ],
+      [
+        "Reload",
+        "0.35 s"
+      ],
+      [
+        "Aiming",
+        "0.25 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ],
+      [
+        "DPS",
+        "18"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/harris500_m1.webp"
+  },
+  {
+    "id": "harris500_m2",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Harris 500 Mk2",
+    "name_en": "Harris 500 Mk2",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 30000,
+    "buy_usd": 3500,
+    "years_required": 0,
+    "prerequisites": [
+      "harris500_m1"
+    ],
+    "unlocks": [
+      "harris500_m3"
+    ],
+    "x": 780,
+    "y": 540,
+    "size": "4 × 1",
+    "fence_price_min_usd": 1400,
+    "fence_price_max_usd": 2100,
+    "stats": [
+      [
+        "Damage",
+        "9"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "120 rounds/min"
+      ],
+      [
+        "Magazine",
+        "5 rounds"
+      ],
+      [
+        "Full damage range",
+        "7"
+      ],
+      [
+        "Reload",
+        "0.35 s"
+      ],
+      [
+        "Aiming",
+        "0.2 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ],
+      [
+        "DPS",
+        "18"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/harris500_m2.webp"
+  },
+  {
+    "id": "harris500_m3",
+    "tier": 2,
+    "rarity": 2,
+    "name_ru": "Harris 500 Mk3",
+    "name_en": "Harris 500 Mk3",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 60000,
+    "buy_usd": 3500,
+    "years_required": 0,
+    "prerequisites": [
+      "harris500_m2"
+    ],
+    "unlocks": [],
+    "x": 780,
+    "y": 720,
+    "size": "4 × 1",
+    "fence_price_min_usd": 1400,
+    "fence_price_max_usd": 2100,
+    "stats": [
+      [
+        "Damage",
+        "9"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "120 rounds/min"
+      ],
+      [
+        "Magazine",
+        "7 rounds"
+      ],
+      [
+        "Full damage range",
+        "9"
+      ],
+      [
+        "Reload",
+        "0.35 s"
+      ],
+      [
+        "Aiming",
+        "0.2 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ],
+      [
+        "DPS",
+        "18"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/harris500_m3.webp"
+  },
+  {
+    "id": "ordr12_m1",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "ORDR-12 Mk1",
+    "name_en": "ORDR-12 Mk1",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 160000,
+    "buy_usd": 28000,
+    "years_required": 0,
+    "prerequisites": [
+      "harris500_m1"
+    ],
+    "unlocks": [
+      "ordr12_m2",
+      "tag12k_m1"
+    ],
+    "x": 660,
+    "y": 540,
+    "size": "4 × 1",
+    "fence_price_min_usd": 11200,
+    "fence_price_max_usd": 16800,
+    "stats": [
+      [
+        "Damage",
+        "9"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "171 rounds/min"
+      ],
+      [
+        "Magazine",
+        "6 rounds"
+      ],
+      [
+        "Full damage range",
+        "7"
+      ],
+      [
+        "Reload",
+        "0.35 s"
+      ],
+      [
+        "Aiming",
+        "0.25 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ],
+      [
+        "DPS",
+        "26"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/ordr12_m1.webp"
+  },
+  {
+    "id": "ordr12_m2",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "ORDR-12 Mk2",
+    "name_en": "ORDR-12 Mk2",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 320000,
+    "buy_usd": 28000,
+    "years_required": 0,
+    "prerequisites": [
+      "ordr12_m1"
+    ],
+    "unlocks": [
+      "ordr12_m3"
+    ],
+    "x": 540,
+    "y": 720,
+    "size": "4 × 1",
+    "fence_price_min_usd": 11200,
+    "fence_price_max_usd": 16800,
+    "stats": [
+      [
+        "Damage",
+        "9"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "171 rounds/min"
+      ],
+      [
+        "Magazine",
+        "6 rounds"
+      ],
+      [
+        "Full damage range",
+        "7"
+      ],
+      [
+        "Reload",
+        "0.35 s"
+      ],
+      [
+        "Aiming",
+        "0.2 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ],
+      [
+        "DPS",
+        "26"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/ordr12_m2.webp"
+  },
+  {
+    "id": "ordr12_m3",
+    "tier": 3,
+    "rarity": 4,
+    "name_ru": "ORDR-12 Mk3",
+    "name_en": "ORDR-12 Mk3",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 640000,
+    "buy_usd": 28000,
+    "years_required": 0,
+    "prerequisites": [
+      "ordr12_m2"
+    ],
+    "unlocks": [],
+    "x": 540,
+    "y": 900,
+    "size": "4 × 1",
+    "fence_price_min_usd": 11200,
+    "fence_price_max_usd": 16800,
+    "stats": [
+      [
+        "Damage",
+        "9"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "171 rounds/min"
+      ],
+      [
+        "Magazine",
+        "8 rounds"
+      ],
+      [
+        "Full damage range",
+        "9"
+      ],
+      [
+        "Reload",
+        "0.35 s"
+      ],
+      [
+        "Aiming",
+        "0.2 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ],
+      [
+        "DPS",
+        "26"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/ordr12_m3.webp"
+  },
+  {
+    "id": "tag12k_m1",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "TAG-12K Mk1",
+    "name_en": "TAG-12K Mk1",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 400000,
+    "buy_usd": 110000,
+    "years_required": 0,
+    "prerequisites": [
+      "ordr12_m1"
+    ],
+    "unlocks": [
+      "tag12k_m2"
+    ],
+    "x": 660,
+    "y": 720,
+    "size": "4 × 2",
+    "stats": [
+      [
+        "Damage",
+        "9"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "240 rounds/min"
+      ],
+      [
+        "Magazine",
+        "5 rounds"
+      ],
+      [
+        "Full damage range",
+        "8"
+      ],
+      [
+        "Reload",
+        "2.3 s"
+      ],
+      [
+        "Aiming",
+        "0.25 s"
+      ],
+      [
+        "Draw",
+        "0.5 s"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/tag12k_m1.webp"
+  },
+  {
+    "id": "tag12k_m2",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "TAG-12K Mk2",
+    "name_en": "TAG-12K Mk2",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 800000,
+    "buy_usd": 110000,
+    "years_required": 0,
+    "prerequisites": [
+      "tag12k_m1"
+    ],
+    "unlocks": [
+      "tag12k_m3"
+    ],
+    "x": 660,
+    "y": 900,
+    "size": "4 × 2",
+    "stats": [
+      [
+        "Damage",
+        "9"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "240 rounds/min"
+      ],
+      [
+        "Magazine",
+        "5 rounds"
+      ],
+      [
+        "Full damage range",
+        "8"
+      ],
+      [
+        "Reload",
+        "2.3 s"
+      ],
+      [
+        "Aiming",
+        "0.2 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/tag12k_m2.webp"
+  },
+  {
+    "id": "tag12k_m3",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "TAG-12K Mk3",
+    "name_en": "TAG-12K Mk3",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 1600000,
+    "buy_usd": 110000,
+    "years_required": 0,
+    "prerequisites": [
+      "tag12k_m2"
+    ],
+    "unlocks": [],
+    "x": 660,
+    "y": 1080,
+    "size": "4 × 2",
+    "stats": [
+      [
+        "Damage",
+        "9"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "240 rounds/min"
+      ],
+      [
+        "Magazine",
+        "8 rounds"
+      ],
+      [
+        "Full damage range",
+        "10"
+      ],
+      [
+        "Reload",
+        "2.3 s"
+      ],
+      [
+        "Aiming",
+        "0.2 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/tag12k_m3.webp"
+  },
+  {
+    "id": "mc10_m1",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "MC-10 Mk1",
+    "name_en": "MC-10 Mk1",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 15000,
+    "buy_usd": 3500,
+    "years_required": 0,
+    "prerequisites": [],
+    "unlocks": [
+      "cb45_m1",
+      "mc10_m2",
+      "jp7_m1"
+    ],
+    "x": 1020,
+    "y": 360,
+    "size": "3 × 2",
+    "fence_price_min_usd": 1400,
+    "fence_price_max_usd": 2100,
+    "stats": [
+      [
+        "Damage",
+        "12"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "667 rounds/min"
+      ],
+      [
+        "Magazine",
+        "20 rounds"
+      ],
+      [
+        "Full damage range",
+        "25"
+      ],
+      [
+        "Reload",
+        "2.4 s"
+      ],
+      [
+        "Aiming",
+        "0.25 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ],
+      [
+        "DPS",
+        "133"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/mc10_m1.webp"
+  },
+  {
+    "id": "mc10_m2",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "MC-10 Mk2",
+    "name_en": "MC-10 Mk2",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 30000,
+    "buy_usd": 3500,
+    "years_required": 0,
+    "prerequisites": [
+      "mc10_m1"
+    ],
+    "unlocks": [
+      "mc10_m3"
+    ],
+    "x": 1020,
+    "y": 540,
+    "size": "3 × 2",
+    "fence_price_min_usd": 1400,
+    "fence_price_max_usd": 2100,
+    "stats": [
+      [
+        "Damage",
+        "12"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "667 rounds/min"
+      ],
+      [
+        "Magazine",
+        "20 rounds"
+      ],
+      [
+        "Full damage range",
+        "25"
+      ],
+      [
+        "Reload",
+        "2.4 s"
+      ],
+      [
+        "Aiming",
+        "0.25 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ],
+      [
+        "DPS",
+        "133"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/mc10_m2.webp"
+  },
+  {
+    "id": "mc10_m3",
+    "tier": 2,
+    "rarity": 2,
+    "name_ru": "MC-10 Mk3",
+    "name_en": "MC-10 Mk3",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 60000,
+    "buy_usd": 3500,
+    "years_required": 0,
+    "prerequisites": [
+      "mc10_m2"
+    ],
+    "unlocks": [],
+    "x": 1020,
+    "y": 720,
+    "size": "3 × 2",
+    "fence_price_min_usd": 1400,
+    "fence_price_max_usd": 2100,
+    "stats": [
+      [
+        "Damage",
+        "12"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "667 rounds/min"
+      ],
+      [
+        "Magazine",
+        "40 rounds"
+      ],
+      [
+        "Full damage range",
+        "29"
+      ],
+      [
+        "Reload",
+        "2.4 s"
+      ],
+      [
+        "Aiming",
+        "0.25 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ],
+      [
+        "DPS",
+        "133"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/mc10_m3.webp"
+  },
+  {
+    "id": "jp7_m1",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "JP-7 Mk1",
+    "name_en": "JP-7 Mk1",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 160000,
+    "buy_usd": 29000,
+    "years_required": 0,
+    "prerequisites": [
+      "mc10_m1"
+    ],
+    "unlocks": [
+      "apscalar_m1",
+      "jp7_m2"
+    ],
+    "x": 1140,
+    "y": 540,
+    "size": "3 × 2",
+    "fence_price_min_usd": 11600,
+    "fence_price_max_usd": 17400,
+    "stats": [
+      [
+        "Damage",
+        "15"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "750 rounds/min"
+      ],
+      [
+        "Magazine",
+        "25 rounds"
+      ],
+      [
+        "Full damage range",
+        "27"
+      ],
+      [
+        "Reload",
+        "2.2 s"
+      ],
+      [
+        "Aiming",
+        "0.25 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ],
+      [
+        "DPS",
+        "188"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/jp7_m1.webp"
+  },
+  {
+    "id": "jp7_m2",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "JP-7 Mk2",
+    "name_en": "JP-7 Mk2",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 320000,
+    "buy_usd": 29000,
+    "years_required": 0,
+    "prerequisites": [
+      "jp7_m1"
+    ],
+    "unlocks": [
+      "jp7_m3"
+    ],
+    "x": 1260,
+    "y": 720,
+    "size": "3 × 2",
+    "fence_price_min_usd": 11600,
+    "fence_price_max_usd": 17400,
+    "stats": [
+      [
+        "Damage",
+        "15"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "750 rounds/min"
+      ],
+      [
+        "Magazine",
+        "25 rounds"
+      ],
+      [
+        "Full damage range",
+        "27"
+      ],
+      [
+        "Reload",
+        "2.2 s"
+      ],
+      [
+        "Aiming",
+        "0.2 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ],
+      [
+        "DPS",
+        "188"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/jp7_m2.webp"
+  },
+  {
+    "id": "jp7_m3",
+    "tier": 3,
+    "rarity": 4,
+    "name_ru": "JP-7 Mk3",
+    "name_en": "JP-7 Mk3",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 640000,
+    "buy_usd": 29000,
+    "years_required": 0,
+    "prerequisites": [
+      "jp7_m2"
+    ],
+    "unlocks": [],
+    "x": 1260,
+    "y": 900,
+    "size": "3 × 2",
+    "fence_price_min_usd": 11600,
+    "fence_price_max_usd": 17400,
+    "stats": [
+      [
+        "Damage",
+        "15"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "750 rounds/min"
+      ],
+      [
+        "Magazine",
+        "40 rounds"
+      ],
+      [
+        "Full damage range",
+        "31"
+      ],
+      [
+        "Reload",
+        "2.2 s"
+      ],
+      [
+        "Aiming",
+        "0.2 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ],
+      [
+        "DPS",
+        "188"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/jp7_m3.webp"
+  },
+  {
+    "id": "apscalar_m1",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "AP Scalar Mk1",
+    "name_en": "AP Scalar Mk1",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 400000,
+    "buy_usd": 115000,
+    "years_required": 0,
+    "prerequisites": [
+      "jp7_m1"
+    ],
+    "unlocks": [
+      "apscalar_m2"
+    ],
+    "x": 1140,
+    "y": 720,
+    "size": "3 × 2",
+    "fence_price_min_usd": 46000,
+    "fence_price_max_usd": 69000,
+    "stats": [
+      [
+        "Damage",
+        "14"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "1,000 rounds/min"
+      ],
+      [
+        "Magazine",
+        "25 rounds"
+      ],
+      [
+        "Full damage range",
+        "30"
+      ],
+      [
+        "Reload",
+        "2.3 s"
+      ],
+      [
+        "Aiming",
+        "0.25 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ],
+      [
+        "DPS",
+        "233"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/apscalar_m1.webp"
+  },
+  {
+    "id": "apscalar_m2",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "AP Scalar Mk2",
+    "name_en": "AP Scalar Mk2",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 800000,
+    "buy_usd": 115000,
+    "years_required": 0,
+    "prerequisites": [
+      "apscalar_m1"
+    ],
+    "unlocks": [
+      "apscalar_m3"
+    ],
+    "x": 1140,
+    "y": 900,
+    "size": "3 × 2",
+    "fence_price_min_usd": 46000,
+    "fence_price_max_usd": 69000,
+    "stats": [
+      [
+        "Damage",
+        "14"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "1,000 rounds/min"
+      ],
+      [
+        "Magazine",
+        "25 rounds"
+      ],
+      [
+        "Full damage range",
+        "30"
+      ],
+      [
+        "Reload",
+        "2.3 s"
+      ],
+      [
+        "Aiming",
+        "0.2 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ],
+      [
+        "DPS",
+        "233"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/apscalar_m2.webp"
+  },
+  {
+    "id": "apscalar_m3",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "AP Scalar Mk3",
+    "name_en": "AP Scalar Mk3",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 1600000,
+    "buy_usd": 115000,
+    "years_required": 0,
+    "prerequisites": [
+      "apscalar_m2"
+    ],
+    "unlocks": [],
+    "x": 1140,
+    "y": 1080,
+    "size": "3 × 2",
+    "fence_price_min_usd": 46000,
+    "fence_price_max_usd": 69000,
+    "stats": [
+      [
+        "Damage",
+        "14"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "1,000 rounds/min"
+      ],
+      [
+        "Magazine",
+        "45 rounds"
+      ],
+      [
+        "Full damage range",
+        "34"
+      ],
+      [
+        "Reload",
+        "2.3 s"
+      ],
+      [
+        "Aiming",
+        "0.2 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ],
+      [
+        "DPS",
+        "233"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/apscalar_m3.webp"
+  },
+  {
+    "id": "kl545_m1",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "KL-545 Mk1",
+    "name_en": "KL-545 Mk1",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 25000,
+    "buy_usd": 6000,
+    "years_required": 0,
+    "prerequisites": [],
+    "unlocks": [
+      "kl545_m2",
+      "rc556_m1",
+      "starh_m1"
+    ],
+    "x": 1500,
+    "y": 360,
+    "size": "4 × 2",
+    "fence_price_min_usd": 2400,
+    "fence_price_max_usd": 3600,
+    "stats": [
+      [
+        "Damage",
+        "15"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "600 rounds/min"
+      ],
+      [
+        "Magazine",
+        "30 rounds"
+      ],
+      [
+        "Full damage range",
+        "45"
+      ],
+      [
+        "Reload",
+        "2.4 s"
+      ],
+      [
+        "Aiming",
+        "0.3 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ],
+      [
+        "DPS",
+        "150"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/kl545_m1.webp"
+  },
+  {
+    "id": "kl545_m2",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "KL-545 Mk2",
+    "name_en": "KL-545 Mk2",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 50000,
+    "buy_usd": 6000,
+    "years_required": 0,
+    "prerequisites": [
+      "kl545_m1"
+    ],
+    "unlocks": [
+      "kl545_m3"
+    ],
+    "x": 1380,
+    "y": 540,
+    "size": "4 × 2",
+    "fence_price_min_usd": 2400,
+    "fence_price_max_usd": 3600,
+    "stats": [
+      [
+        "Damage",
+        "15"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "600 rounds/min"
+      ],
+      [
+        "Magazine",
+        "30 rounds"
+      ],
+      [
+        "Full damage range",
+        "45"
+      ],
+      [
+        "Reload",
+        "2.4 s"
+      ],
+      [
+        "Aiming",
+        "0.25 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ],
+      [
+        "DPS",
+        "150"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/kl545_m2.webp"
+  },
+  {
+    "id": "kl545_m3",
+    "tier": 2,
+    "rarity": 2,
+    "name_ru": "KL-545 Mk3",
+    "name_en": "KL-545 Mk3",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 100000,
+    "buy_usd": 6000,
+    "years_required": 0,
+    "prerequisites": [
+      "kl545_m2"
+    ],
+    "unlocks": [],
+    "x": 1380,
+    "y": 720,
+    "size": "4 × 2",
+    "fence_price_min_usd": 2400,
+    "fence_price_max_usd": 3600,
+    "stats": [
+      [
+        "Damage",
+        "15"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "600 rounds/min"
+      ],
+      [
+        "Magazine",
+        "45 rounds"
+      ],
+      [
+        "Full damage range",
+        "50"
+      ],
+      [
+        "Reload",
+        "2.4 s"
+      ],
+      [
+        "Aiming",
+        "0.25 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ],
+      [
+        "DPS",
+        "150"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/kl545_m3.webp"
+  },
+  {
+    "id": "rc556_m1",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "RC 5.56 Mk1",
+    "name_en": "RC 5.56 Mk1",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 200000,
+    "buy_usd": 32000,
+    "years_required": 0,
+    "prerequisites": [
+      "kl545_m1"
+    ],
+    "unlocks": [
+      "srreaper_m1",
+      "rc556_m2",
+      "drm14_m1"
+    ],
+    "x": 1500,
+    "y": 540,
+    "size": "4 × 2",
+    "fence_price_min_usd": 12800,
+    "fence_price_max_usd": 19200,
+    "stats": [
+      [
+        "Damage",
+        "16"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "667 rounds/min"
+      ],
+      [
+        "Magazine",
+        "30 rounds"
+      ],
+      [
+        "Full damage range",
+        "55"
+      ],
+      [
+        "Reload",
+        "2.3 s"
+      ],
+      [
+        "Aiming",
+        "0.3 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ],
+      [
+        "DPS",
+        "178"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/rc556_m1.webp"
+  },
+  {
+    "id": "rc556_m2",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "RC 5.56 Mk2",
+    "name_en": "RC 5.56 Mk2",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 400000,
+    "buy_usd": 32000,
+    "years_required": 0,
+    "prerequisites": [
+      "rc556_m1"
+    ],
+    "unlocks": [
+      "rc556_m3"
+    ],
+    "x": 1620,
+    "y": 720,
+    "size": "4 × 2",
+    "fence_price_min_usd": 12800,
+    "fence_price_max_usd": 19200,
+    "stats": [
+      [
+        "Damage",
+        "16"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "667 rounds/min"
+      ],
+      [
+        "Magazine",
+        "30 rounds"
+      ],
+      [
+        "Full damage range",
+        "55"
+      ],
+      [
+        "Reload",
+        "2.3 s"
+      ],
+      [
+        "Aiming",
+        "0.25 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ],
+      [
+        "DPS",
+        "178"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/rc556_m2.webp"
+  },
+  {
+    "id": "rc556_m3",
+    "tier": 3,
+    "rarity": 4,
+    "name_ru": "RC 5.56 Mk3",
+    "name_en": "RC 5.56 Mk3",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 800000,
+    "buy_usd": 32000,
+    "years_required": 0,
+    "prerequisites": [
+      "rc556_m2"
+    ],
+    "unlocks": [],
+    "x": 1620,
+    "y": 900,
+    "size": "4 × 2",
+    "fence_price_min_usd": 12800,
+    "fence_price_max_usd": 19200,
+    "stats": [
+      [
+        "Damage",
+        "16"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "667 rounds/min"
+      ],
+      [
+        "Magazine",
+        "50 rounds"
+      ],
+      [
+        "Full damage range",
+        "60"
+      ],
+      [
+        "Reload",
+        "2.3 s"
+      ],
+      [
+        "Aiming",
+        "0.25 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ],
+      [
+        "DPS",
+        "178"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/rc556_m3.webp"
+  },
+  {
+    "id": "srreaper_m1",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "SR Reaper Mk1",
+    "name_en": "SR Reaper Mk1",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 400000,
+    "buy_usd": 120000,
+    "years_required": 0,
+    "prerequisites": [
+      "rc556_m1"
+    ],
+    "unlocks": [
+      "srreaper_m2"
+    ],
+    "x": 1500,
+    "y": 720,
+    "size": "4 × 2",
+    "fence_price_min_usd": 48000,
+    "fence_price_max_usd": 72000,
+    "stats": [
+      [
+        "Damage",
+        "17"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "750 rounds/min"
+      ],
+      [
+        "Magazine",
+        "20 rounds"
+      ],
+      [
+        "Full damage range",
+        "65"
+      ],
+      [
+        "Reload",
+        "2.3 s"
+      ],
+      [
+        "Aiming",
+        "0.3 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ],
+      [
+        "DPS",
+        "213"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/srreaper_m1.webp"
+  },
+  {
+    "id": "srreaper_m2",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "SR Reaper Mk2",
+    "name_en": "SR Reaper Mk2",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 800000,
+    "buy_usd": 120000,
+    "years_required": 0,
+    "prerequisites": [
+      "srreaper_m1"
+    ],
+    "unlocks": [
+      "srreaper_m3"
+    ],
+    "x": 1500,
+    "y": 900,
+    "size": "4 × 2",
+    "fence_price_min_usd": 48000,
+    "fence_price_max_usd": 72000,
+    "stats": [
+      [
+        "Damage",
+        "17"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "750 rounds/min"
+      ],
+      [
+        "Magazine",
+        "20 rounds"
+      ],
+      [
+        "Full damage range",
+        "65"
+      ],
+      [
+        "Reload",
+        "2.3 s"
+      ],
+      [
+        "Aiming",
+        "0.25 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ],
+      [
+        "DPS",
+        "213"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/srreaper_m2.webp"
+  },
+  {
+    "id": "srreaper_m3",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "SR Reaper Mk3",
+    "name_en": "SR Reaper Mk3",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 1600000,
+    "buy_usd": 120000,
+    "years_required": 0,
+    "prerequisites": [
+      "srreaper_m2"
+    ],
+    "unlocks": [],
+    "x": 1500,
+    "y": 1080,
+    "size": "4 × 2",
+    "fence_price_min_usd": 48000,
+    "fence_price_max_usd": 72000,
+    "stats": [
+      [
+        "Damage",
+        "17"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "750 rounds/min"
+      ],
+      [
+        "Magazine",
+        "40 rounds"
+      ],
+      [
+        "Full damage range",
+        "70"
+      ],
+      [
+        "Reload",
+        "2.3 s"
+      ],
+      [
+        "Aiming",
+        "0.25 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ],
+      [
+        "DPS",
+        "213"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/srreaper_m3.webp"
+  },
+  {
+    "id": "backpack_2",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Sports Bag",
+    "name_en": "Sports Bag",
+    "category": "custom_node_gears",
+    "unlock_cost_usd": 5000,
+    "buy_usd": 5000,
+    "years_required": 0,
+    "prerequisites": [],
+    "unlocks": [
+      "backpack_3"
+    ],
+    "x": 2340,
+    "y": 360,
+    "size": "2 × 2",
+    "stats": [
+      [
+        "Inventory rows",
+        "2"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/backpack_2.webp"
+  },
+  {
+    "id": "backpack_3",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Sports Bag",
+    "name_en": "Sports Bag",
+    "category": "custom_node_gears",
+    "unlock_cost_usd": 35000,
+    "buy_usd": 15000,
+    "years_required": 0,
+    "prerequisites": [
+      "backpack_2"
+    ],
+    "unlocks": [
+      "backpack_4"
+    ],
+    "x": 2340,
+    "y": 720,
+    "size": "2 × 2",
+    "stats": [
+      [
+        "Inventory rows",
+        "4"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/backpack_3.webp"
+  },
+  {
+    "id": "backpack_4",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "Sports Bag",
+    "name_en": "Sports Bag",
+    "category": "custom_node_gears",
+    "unlock_cost_usd": 150000,
+    "buy_usd": 40000,
+    "years_required": 0,
+    "prerequisites": [
+      "backpack_3"
+    ],
+    "unlocks": [],
+    "x": 2340,
+    "y": 1080,
+    "size": "2 × 2",
+    "stats": [
+      [
+        "Inventory rows",
+        "6"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/backpack_4.webp"
+  },
+  {
+    "id": "flash_grenade_1",
+    "tier": 1,
+    "rarity": 4,
+    "name_ru": "Светошумовая граната",
+    "name_en": "Flash Grenade",
+    "category": "custom_node_gears",
+    "unlock_cost_usd": 25000,
+    "buy_usd": 4000,
+    "years_required": 0,
+    "prerequisites": [
+      "belt_2"
+    ],
+    "unlocks": [
+      "smoke_grenade_1"
+    ],
+    "x": 2580,
+    "y": 720,
+    "size": "1 × 1",
+    "fence_price_min_usd": 1600,
+    "fence_price_max_usd": 2400,
+    "stats": [
+      [
+        "Reuse delay",
+        "1 s"
+      ],
+      [
+        "Draw",
+        "0.25 s"
+      ],
+      [
+        "Use",
+        "0.45 s"
+      ],
+      [
+        "After use",
+        "0.6 s"
+      ],
+      [
+        "Fuse timer",
+        "2 s"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/flash_grenade_1.webp"
+  },
+  {
+    "id": "smoke_grenade_1",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Дымовая граната",
+    "name_en": "Smoke Grenade",
+    "category": "custom_node_gears",
+    "unlock_cost_usd": 50000,
+    "buy_usd": 5040,
+    "years_required": 0,
+    "prerequisites": [
+      "flash_grenade_1"
+    ],
+    "unlocks": [
+      "frag_grenade_1"
+    ],
+    "x": 2580,
+    "y": 900,
+    "size": "1 × 1",
+    "fence_price_min_usd": 2016,
+    "fence_price_max_usd": 3024,
+    "stats": [
+      [
+        "Reuse delay",
+        "1 s"
+      ],
+      [
+        "Draw",
+        "0.25 s"
+      ],
+      [
+        "Use",
+        "0.45 s"
+      ],
+      [
+        "After use",
+        "0.6 s"
+      ],
+      [
+        "Fuse timer",
+        "2 s"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/smoke_grenade_1.webp"
+  },
+  {
+    "id": "vest1_m1",
+    "tier": 1,
+    "rarity": 1,
+    "name_ru": "Легкий бронежилет",
+    "name_en": "Light Body Armor",
+    "category": "custom_node_gears",
+    "unlock_cost_usd": 5000,
+    "buy_usd": 4000,
+    "years_required": 0,
+    "prerequisites": [],
+    "unlocks": [
+      "armor_plate_1",
+      "vest2_m1"
+    ],
+    "x": 2220,
+    "y": 360,
+    "size": "2 × 2",
+    "fence_price_min_usd": 1600,
+    "fence_price_max_usd": 2400,
+    "stats": [
+      [
+        "Armor segments",
+        "1"
+      ],
+      [
+        "Block rate",
+        "0"
+      ],
+      [
+        "Segments",
+        "1"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/vest1_m1.webp"
+  },
+  {
+    "id": "vest2_m1",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Средний бронежилет",
+    "name_en": "Medium Body Armor",
+    "category": "custom_node_gears",
+    "unlock_cost_usd": 15000,
+    "buy_usd": 15000,
+    "years_required": 0,
+    "prerequisites": [
+      "vest1_m1"
+    ],
+    "unlocks": [
+      "vest3_m1"
+    ],
+    "x": 2220,
+    "y": 540,
+    "size": "2 × 2",
+    "fence_price_min_usd": 6000,
+    "fence_price_max_usd": 9000,
+    "stats": [
+      [
+        "Armor segments",
+        "2"
+      ],
+      [
+        "Block rate",
+        "0"
+      ],
+      [
+        "Segments",
+        "2"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/vest2_m1.webp"
+  },
+  {
+    "id": "vest3_m1",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Штурмовой бронежилет",
+    "name_en": "Assault Body Armor",
+    "category": "custom_node_gears",
+    "unlock_cost_usd": 250000,
+    "buy_usd": 70000,
+    "years_required": 0,
+    "prerequisites": [
+      "vest2_m1"
+    ],
+    "unlocks": [
+      "vest4_m1"
+    ],
+    "x": 2220,
+    "y": 720,
+    "size": "2 × 2",
+    "fence_price_min_usd": 28000,
+    "fence_price_max_usd": 42000,
+    "stats": [
+      [
+        "Armor segments",
+        "3"
+      ],
+      [
+        "Block rate",
+        "0"
+      ],
+      [
+        "Segments",
+        "3"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/vest3_m1.webp"
+  },
+  {
+    "id": "vest4_m1",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "Тяжелый бронежилет",
+    "name_en": "Heavy Body Armor",
+    "category": "custom_node_gears",
+    "unlock_cost_usd": 500000,
+    "buy_usd": 140000,
+    "years_required": 0,
+    "prerequisites": [
+      "vest3_m1"
+    ],
+    "unlocks": [],
+    "x": 2220,
+    "y": 1080,
+    "size": "2 × 2",
+    "fence_price_min_usd": 56000,
+    "fence_price_max_usd": 84000,
+    "stats": [
+      [
+        "Armor segments",
+        "4"
+      ],
+      [
+        "Block rate",
+        "0"
+      ],
+      [
+        "Segments",
+        "4"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/vest4_m1.webp"
+  },
+  {
+    "id": "armor_plate_1",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Стальная пластина",
+    "name_en": "Steel Plate",
+    "category": "custom_node_gears",
+    "unlock_cost_usd": 5000,
+    "buy_usd": 1000,
+    "years_required": 0,
+    "prerequisites": [
+      "vest1_m1"
+    ],
+    "unlocks": [
+      "armor_plate_2"
+    ],
+    "x": 2100,
+    "y": 540,
+    "size": "1 × 1",
+    "fence_price_min_usd": 400,
+    "fence_price_max_usd": 600,
+    "stats": [
+      [
+        "Reuse delay",
+        "0 s"
+      ],
+      [
+        "Draw",
+        "0.25 s"
+      ],
+      [
+        "Use",
+        "1.3 s"
+      ],
+      [
+        "After use",
+        "0.3 s"
+      ],
+      [
+        "Usable on the move",
+        "Yes"
+      ],
+      [
+        "Interrupted by jumping",
+        "No"
+      ],
+      [
+        "Armor segments",
+        "1"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/armor_plate_1.webp"
+  },
+  {
+    "id": "armor_plate_2",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "Steel Plate",
+    "name_en": "Steel Plate",
+    "category": "custom_node_gears",
+    "unlock_cost_usd": 100000,
+    "buy_usd": 5000,
+    "years_required": 225,
+    "prerequisites": [
+      "armor_plate_1"
+    ],
+    "unlocks": [],
+    "x": 2100,
+    "y": 1080,
+    "size": "1 × 1",
+    "stats": [
+      [
+        "Reuse delay",
+        "0 s"
+      ],
+      [
+        "Draw",
+        "0.25 s"
+      ],
+      [
+        "Use",
+        "1.6 s"
+      ],
+      [
+        "After use",
+        "0.3 s"
+      ],
+      [
+        "Usable on the move",
+        "Yes"
+      ],
+      [
+        "Interrupted by jumping",
+        "No"
+      ],
+      [
+        "Armor segments",
+        "2"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/armor_plate_2.webp"
+  },
+  {
+    "id": "belt_1",
+    "tier": 1,
+    "rarity": 1,
+    "name_ru": "Versatile Pouch",
+    "name_en": "Versatile Pouch",
+    "category": "custom_node_gears",
+    "unlock_cost_usd": 5000,
+    "buy_usd": 250,
+    "years_required": 0,
+    "prerequisites": [],
+    "unlocks": [
+      "belt_2",
+      "painkiller_1"
+    ],
+    "x": 2460,
+    "y": 360,
+    "size": "1 × 1",
+    "stats": [
+      [
+        "Pockets",
+        "1"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/belt_1.webp"
+  },
+  {
+    "id": "belt_2",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Versatile Pouch",
+    "name_en": "Versatile Pouch",
+    "category": "custom_node_gears",
+    "unlock_cost_usd": 10000,
+    "buy_usd": 1200,
+    "years_required": 0,
+    "prerequisites": [
+      "belt_1"
+    ],
+    "unlocks": [
+      "belt_3",
+      "flash_grenade_1"
+    ],
+    "x": 2460,
+    "y": 540,
+    "size": "1 × 1",
+    "stats": [
+      [
+        "Pockets",
+        "2"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/belt_2.webp"
+  },
+  {
+    "id": "belt_3",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Versatile Pouch",
+    "name_en": "Versatile Pouch",
+    "category": "custom_node_gears",
+    "unlock_cost_usd": 25000,
+    "buy_usd": 2700,
+    "years_required": 0,
+    "prerequisites": [
+      "belt_2"
+    ],
+    "unlocks": [
+      "belt_4"
+    ],
+    "x": 2460,
+    "y": 720,
+    "size": "1 × 1",
+    "stats": [
+      [
+        "Pockets",
+        "3"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/belt_3.webp"
+  },
+  {
+    "id": "belt_4",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "Versatile Pouch",
+    "name_en": "Versatile Pouch",
+    "category": "custom_node_gears",
+    "unlock_cost_usd": 50000,
+    "buy_usd": 12000,
+    "years_required": 0,
+    "prerequisites": [
+      "belt_3"
+    ],
+    "unlocks": [],
+    "x": 2460,
+    "y": 1080,
+    "size": "1 × 1",
+    "stats": [
+      [
+        "Pockets",
+        "4"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/belt_4.webp"
+  },
+  {
+    "id": "afak_1",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "AFAK",
+    "name_en": "AFAK",
+    "category": "custom_node_gears",
+    "unlock_cost_usd": 5000,
+    "buy_usd": 500,
+    "years_required": 5,
+    "prerequisites": [
+      "painkiller_1"
+    ],
+    "unlocks": [],
+    "x": 2820,
+    "y": 720,
+    "size": "1 × 1",
+    "fence_price_min_usd": 200,
+    "fence_price_max_usd": 300,
+    "stats": [
+      [
+        "Reuse delay",
+        "8 s"
+      ],
+      [
+        "Draw",
+        "0.3 s"
+      ],
+      [
+        "Use",
+        "9 s"
+      ],
+      [
+        "After use",
+        "0.7 s"
+      ],
+      [
+        "Usable on the move",
+        "No"
+      ],
+      [
+        "Interrupted by jumping",
+        "Yes"
+      ],
+      [
+        "Healing amount",
+        "100"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/afak_1.webp"
+  },
+  {
+    "id": "painkiller_1",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Обезболивающие",
+    "name_en": "Painkillers",
+    "category": "custom_node_gears",
+    "unlock_cost_usd": 10000,
+    "buy_usd": 500,
+    "years_required": 0,
+    "prerequisites": [
+      "belt_1"
+    ],
+    "unlocks": [
+      "painkiller_2",
+      "afak_1"
+    ],
+    "x": 2700,
+    "y": 540,
+    "size": "1 × 1",
+    "fence_price_min_usd": 200,
+    "fence_price_max_usd": 300,
+    "stats": [
+      [
+        "Reuse delay",
+        "3 s"
+      ],
+      [
+        "Draw",
+        "0.25 s"
+      ],
+      [
+        "Use",
+        "1.8 s"
+      ],
+      [
+        "After use",
+        "0.6 s"
+      ],
+      [
+        "Usable on the move",
+        "Yes"
+      ],
+      [
+        "Interrupted by jumping",
+        "No"
+      ],
+      [
+        "Healing amount",
+        "25"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/painkiller_1.webp"
+  },
+  {
+    "id": "painkiller_2",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Painkillers",
+    "name_en": "Painkillers",
+    "category": "custom_node_gears",
+    "unlock_cost_usd": 20000,
+    "buy_usd": 1600,
+    "years_required": 0,
+    "prerequisites": [
+      "painkiller_1"
+    ],
+    "unlocks": [
+      "injector_1"
+    ],
+    "x": 2700,
+    "y": 720,
+    "size": "1 × 1",
+    "stats": [
+      [
+        "Reuse delay",
+        "3 s"
+      ],
+      [
+        "Draw",
+        "0.25 s"
+      ],
+      [
+        "Use",
+        "1.8 s"
+      ],
+      [
+        "After use",
+        "0.6 s"
+      ],
+      [
+        "Usable on the move",
+        "Yes"
+      ],
+      [
+        "Interrupted by jumping",
+        "No"
+      ],
+      [
+        "Healing amount",
+        "40"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/painkiller_2.webp"
+  },
+  {
+    "id": "injector_1",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Инъектор",
+    "name_en": "Injector",
+    "category": "custom_node_gears",
+    "unlock_cost_usd": 25000,
+    "buy_usd": 2000,
+    "years_required": 0,
+    "prerequisites": [
+      "painkiller_2"
+    ],
+    "unlocks": [
+      "injector_2"
+    ],
+    "x": 2700,
+    "y": 900,
+    "size": "1 × 1",
+    "fence_price_min_usd": 800,
+    "fence_price_max_usd": 1200,
+    "stats": [
+      [
+        "Reuse delay",
+        "4 s"
+      ],
+      [
+        "Draw",
+        "0.4 s"
+      ],
+      [
+        "Use",
+        "0.9 s"
+      ],
+      [
+        "After use",
+        "0.5 s"
+      ],
+      [
+        "Usable on the move",
+        "Yes"
+      ],
+      [
+        "Interrupted by jumping",
+        "No"
+      ],
+      [
+        "Effect period",
+        "1 s"
+      ],
+      [
+        "Effect ticks",
+        "5"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/injector_1.webp"
+  },
+  {
+    "id": "injector_2",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "Injector",
+    "name_en": "Injector",
+    "category": "custom_node_gears",
+    "unlock_cost_usd": 50000,
+    "buy_usd": 6000,
+    "years_required": 0,
+    "prerequisites": [
+      "injector_1"
+    ],
+    "unlocks": [],
+    "x": 2700,
+    "y": 1080,
+    "size": "1 × 1",
+    "stats": [
+      [
+        "Reuse delay",
+        "4 s"
+      ],
+      [
+        "Draw",
+        "0.4 s"
+      ],
+      [
+        "Use",
+        "0.9 s"
+      ],
+      [
+        "After use",
+        "0.5 s"
+      ],
+      [
+        "Usable on the move",
+        "Yes"
+      ],
+      [
+        "Interrupted by jumping",
+        "No"
+      ],
+      [
+        "Effect period",
+        "1 s"
+      ],
+      [
+        "Effect ticks",
+        "5"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/injector_2.webp"
+  },
+  {
+    "id": "home_1",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Трейлер",
+    "name_en": "Trailer",
+    "category": "custom_node_houses",
+    "unlock_cost_usd": 0,
+    "buy_usd": 10000,
+    "years_required": 0,
+    "prerequisites": [],
+    "unlocks": [
+      "home_2"
+    ],
+    "x": -660,
+    "y": -360,
+    "size": "2 × 2",
+    "fence_price_min_usd": 4000,
+    "fence_price_max_usd": 6000,
+    "stats": [
+      [
+        "Dirty cash limit",
+        "5,000,000"
+      ],
+      [
+        "Laundering speedup slots",
+        "1"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/home_1.webp"
+  },
+  {
+    "id": "home_2",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Небольшой дом",
+    "name_en": "Small House",
+    "category": "custom_node_houses",
+    "unlock_cost_usd": 200000,
+    "buy_usd": 600000,
+    "years_required": 0,
+    "prerequisites": [
+      "home_1"
+    ],
+    "unlocks": [],
+    "x": -660,
+    "y": -720,
+    "size": "2 × 2",
+    "fence_price_min_usd": 240000,
+    "fence_price_max_usd": 360000,
+    "stats": [
+      [
+        "Dirty cash limit",
+        "50,000,000"
+      ],
+      [
+        "Laundering speedup slots",
+        "3"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/home_2.webp"
+  },
+  {
+    "id": "wall_2",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Сетчатый забор",
+    "name_en": "Mesh Fence",
+    "category": "custom_node_houses",
+    "unlock_cost_usd": 25000,
+    "buy_usd": 15000,
+    "years_required": 0,
+    "prerequisites": [],
+    "unlocks": [
+      "wall_3"
+    ],
+    "x": -780,
+    "y": -360,
+    "size": "2 × 2",
+    "fence_price_min_usd": 6000,
+    "fence_price_max_usd": 9000,
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/wall_2.webp"
+  },
+  {
+    "id": "wall_3",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Металлический забор",
+    "name_en": "Metal Fence",
+    "category": "custom_node_houses",
+    "unlock_cost_usd": 100000,
+    "buy_usd": 50000,
+    "years_required": 0,
+    "prerequisites": [
+      "wall_2"
+    ],
+    "unlocks": [
+      "wall_4"
+    ],
+    "x": -780,
+    "y": -720,
+    "size": "2 × 2",
+    "fence_price_min_usd": 20000,
+    "fence_price_max_usd": 30000,
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/wall_3.webp"
+  },
+  {
+    "id": "wall_4",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "Бетонный забор",
+    "name_en": "Concrete Fence",
+    "category": "custom_node_houses",
+    "unlock_cost_usd": 200000,
+    "buy_usd": 500000,
+    "years_required": 0,
+    "prerequisites": [
+      "wall_3"
+    ],
+    "unlocks": [],
+    "x": -780,
+    "y": -1080,
+    "size": "2 × 2",
+    "fence_price_min_usd": 200000,
+    "fence_price_max_usd": 300000,
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/wall_4.webp"
+  },
+  {
+    "id": "defense_module_1",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Электронный предохранитель",
+    "name_en": "Electronic Fuse",
+    "category": "custom_node_houses",
+    "unlock_cost_usd": 10000,
+    "buy_usd": 20000,
+    "years_required": 0,
+    "prerequisites": [],
+    "unlocks": [
+      "location_alarm_1",
+      "personal_alarm_1",
+      "defense_module_2"
+    ],
+    "x": -300,
+    "y": -360,
+    "size": "1 × 2",
+    "fence_price_min_usd": 8000,
+    "fence_price_max_usd": 12000,
+    "stats": [
+      [
+        "Defense points",
+        "20"
+      ],
+      [
+        "Decoders to cancel it",
+        "4 Legendary · 7 Epic · 20 Uncommon"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/defense_module_1.webp"
+  },
+  {
+    "id": "defense_module_2",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Электронный предохранитель",
+    "name_en": "Electronic Fuse",
+    "category": "custom_node_houses",
+    "unlock_cost_usd": 150000,
+    "buy_usd": 100000,
+    "years_required": 0,
+    "prerequisites": [
+      "defense_module_1"
+    ],
+    "unlocks": [
+      "defense_module_3"
+    ],
+    "x": -300,
+    "y": -720,
+    "size": "1 × 2",
+    "fence_price_min_usd": 40000,
+    "fence_price_max_usd": 60000,
+    "stats": [
+      [
+        "Defense points",
+        "3"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/defense_module_2.webp"
+  },
+  {
+    "id": "defense_module_3",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "Electronic Fuse",
+    "name_en": "Electronic Fuse",
+    "category": "custom_node_houses",
+    "unlock_cost_usd": 500000,
+    "buy_usd": 250000,
+    "years_required": 0,
+    "prerequisites": [
+      "defense_module_2"
+    ],
+    "unlocks": [],
+    "x": -300,
+    "y": -1080,
+    "size": "1 × 2",
+    "stats": [
+      [
+        "Defense points",
+        "5"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/defense_module_3.webp"
+  },
+  {
+    "id": "clan_alarm_1",
+    "tier": 2,
+    "rarity": 5,
+    "name_ru": "Система охраны",
+    "name_en": "Alarm System",
+    "category": "custom_node_houses",
+    "unlock_cost_usd": 50000,
+    "buy_usd": 200000,
+    "years_required": 0,
+    "prerequisites": [
+      "personal_alarm_1"
+    ],
+    "unlocks": [],
+    "x": -180,
+    "y": -720,
+    "size": "1 × 2",
+    "fence_price_min_usd": 80000,
+    "fence_price_max_usd": 120000,
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/clan_alarm_1.webp"
+  },
+  {
+    "id": "location_alarm_1",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Система охраны",
+    "name_en": "Alarm System",
+    "category": "custom_node_houses",
+    "unlock_cost_usd": 15000,
+    "buy_usd": 30000,
+    "years_required": 105,
+    "prerequisites": [
+      "defense_module_1"
+    ],
+    "unlocks": [],
+    "x": -60,
+    "y": -540,
+    "size": "1 × 2",
+    "fence_price_min_usd": 12000,
+    "fence_price_max_usd": 18000,
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/location_alarm_1.webp"
+  },
+  {
+    "id": "personal_alarm_1",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Система охраны",
+    "name_en": "Alarm System",
+    "category": "custom_node_houses",
+    "unlock_cost_usd": 25000,
+    "buy_usd": 60000,
+    "years_required": 0,
+    "prerequisites": [
+      "defense_module_1"
+    ],
+    "unlocks": [
+      "clan_alarm_1"
+    ],
+    "x": -180,
+    "y": -540,
+    "size": "1 × 2",
+    "fence_price_min_usd": 24000,
+    "fence_price_max_usd": 36000,
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/personal_alarm_1.webp"
+  },
+  {
+    "id": "money_workbench_speedup_1",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Счетчик банкнот",
+    "name_en": "Banknote Counter",
+    "category": "custom_node_furniture",
+    "unlock_cost_usd": 10000,
+    "buy_usd": 30000,
+    "years_required": 0,
+    "prerequisites": [],
+    "unlocks": [
+      "money_workbench_speedup_2"
+    ],
+    "x": 360,
+    "y": -360,
+    "size": "2 × 2",
+    "fence_price_min_usd": 12000,
+    "fence_price_max_usd": 18000,
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/money_workbench_speedup_1.webp"
+  },
+  {
+    "id": "money_workbench_speedup_2",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Banknote Counter",
+    "name_en": "Banknote Counter",
+    "category": "custom_node_furniture",
+    "unlock_cost_usd": 50000,
+    "buy_usd": 65000,
+    "years_required": 0,
+    "prerequisites": [
+      "money_workbench_speedup_1"
+    ],
+    "unlocks": [
+      "money_workbench_speedup_3"
+    ],
+    "x": 360,
+    "y": -720,
+    "size": "2 × 2",
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/money_workbench_speedup_2.webp"
+  },
+  {
+    "id": "money_workbench_speedup_3",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "Banknote Counter",
+    "name_en": "Banknote Counter",
+    "category": "custom_node_furniture",
+    "unlock_cost_usd": 150000,
+    "buy_usd": 150000,
+    "years_required": 0,
+    "prerequisites": [
+      "money_workbench_speedup_2"
+    ],
+    "unlocks": [],
+    "x": 360,
+    "y": -1080,
+    "size": "2 × 2",
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/money_workbench_speedup_3.webp"
+  },
+  {
+    "id": "collection_upgrade_1",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Дополнительная коллекция",
+    "name_en": "Additional Collection",
+    "category": "custom_node_furniture",
+    "unlock_cost_usd": 25000,
+    "buy_usd": 34000,
+    "years_required": 0,
+    "prerequisites": [
+      "collection_table"
+    ],
+    "unlocks": [
+      "collection_upgrade_2"
+    ],
+    "x": 1320,
+    "y": -540,
+    "size": "2 × 1",
+    "fence_price_min_usd": 13600,
+    "fence_price_max_usd": 20400,
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/collection_upgrade_1.webp"
+  },
+  {
+    "id": "collection_upgrade_2",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Особая коллекция",
+    "name_en": "Special Collection",
+    "category": "custom_node_furniture",
+    "unlock_cost_usd": 50000,
+    "buy_usd": 100000,
+    "years_required": 0,
+    "prerequisites": [
+      "collection_upgrade_1"
+    ],
+    "unlocks": [
+      "collection_upgrade_3"
+    ],
+    "x": 1320,
+    "y": -720,
+    "size": "2 × 1",
+    "fence_price_min_usd": 40000,
+    "fence_price_max_usd": 60000,
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/collection_upgrade_2.webp"
+  },
+  {
+    "id": "collection_upgrade_3",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "Уникальная коллекция",
+    "name_en": "Unique Collection",
+    "category": "custom_node_furniture",
+    "unlock_cost_usd": 100000,
+    "buy_usd": 250000,
+    "years_required": 0,
+    "prerequisites": [
+      "collection_upgrade_2"
+    ],
+    "unlocks": [],
+    "x": 1320,
+    "y": -1080,
+    "size": "2 × 1",
+    "fence_price_min_usd": 100000,
+    "fence_price_max_usd": 150000,
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/collection_upgrade_3.webp"
+  },
+  {
+    "id": "cargo_workbench_1",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Cargo Workbench",
+    "name_en": "Cargo Workbench",
+    "category": "custom_node_furniture",
+    "unlock_cost_usd": 5000,
+    "buy_usd": 15000,
+    "years_required": 0,
+    "prerequisites": [],
+    "unlocks": [
+      "cargo_workbench_toolbox_1"
+    ],
+    "x": 720,
+    "y": -360,
+    "size": "2 × 2",
+    "stats": [
+      [
+        "Slots",
+        "2"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/cargo_workbench_1.webp"
+  },
+  {
+    "id": "cargo_workbench_slot_1",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "Bench Vise",
+    "name_en": "Bench Vise",
+    "category": "custom_node_furniture",
+    "unlock_cost_usd": 100000,
+    "buy_usd": 250000,
+    "years_required": 0,
+    "prerequisites": [
+      "cargo_workbench_circular_saw_1"
+    ],
+    "unlocks": [],
+    "x": 720,
+    "y": -1080,
+    "size": "2 × 2",
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/cargo_workbench_slot_1.webp"
+  },
+  {
+    "id": "cargo_workbench_toolbox_1",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Locksmith Tools",
+    "name_en": "Locksmith Tools",
+    "category": "custom_node_furniture",
+    "unlock_cost_usd": 20000,
+    "buy_usd": 15000,
+    "years_required": 0,
+    "prerequisites": [
+      "cargo_workbench_1"
+    ],
+    "unlocks": [
+      "cargo_workbench_circular_saw_1"
+    ],
+    "x": 720,
+    "y": -540,
+    "size": "2 × 2",
+    "stats": [
+      [
+        "Speedup",
+        "+20%"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/cargo_workbench_toolbox_1.webp"
+  },
+  {
+    "id": "cargo_workbench_circular_saw_1",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Cargo Saw",
+    "name_en": "Cargo Saw",
+    "category": "custom_node_furniture",
+    "unlock_cost_usd": 45000,
+    "buy_usd": 41000,
+    "years_required": 0,
+    "prerequisites": [
+      "cargo_workbench_toolbox_1"
+    ],
+    "unlocks": [
+      "cargo_workbench_slot_1"
+    ],
+    "x": 720,
+    "y": -720,
+    "size": "2 × 2",
+    "stats": [
+      [
+        "Speedup",
+        "+20%"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/cargo_workbench_circular_saw_1.webp"
+  },
+  {
+    "id": "cargo_exchange_workbench_1",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Верстак для контрабанды",
+    "name_en": "Contraband Workbench",
+    "category": "custom_node_furniture",
+    "unlock_cost_usd": 20000,
+    "buy_usd": 20000,
+    "years_required": 0,
+    "prerequisites": [],
+    "unlocks": [
+      "cargo_exchange_workbench_additional_slot_upgrade",
+      "cargo_exchange_workbench_speedup_upgrade_1"
+    ],
+    "x": 480,
+    "y": -360,
+    "size": "2 × 2",
+    "fence_price_min_usd": 8000,
+    "fence_price_max_usd": 12000,
+    "stats": [
+      [
+        "Base slots",
+        "1"
+      ],
+      [
+        "Speedup slots",
+        "2"
+      ],
+      [
+        "Extra space slots",
+        "1"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/cargo_exchange_workbench_1.webp"
+  },
+  {
+    "id": "cargo_exchange_workbench_additional_slot_upgrade",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Tool Box",
+    "name_en": "Tool Box",
+    "category": "custom_node_furniture",
+    "unlock_cost_usd": 150000,
+    "buy_usd": 200000,
+    "years_required": 0,
+    "prerequisites": [
+      "cargo_exchange_workbench_1"
+    ],
+    "unlocks": [
+      "cargo_exchange_workbench_additional_double_slot_upgrade"
+    ],
+    "x": 480,
+    "y": -720,
+    "size": "2 × 2",
+    "stats": [
+      [
+        "Extra cargo slots",
+        "1"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/cargo_exchange_workbench_additional_slot_upgrade.webp"
+  },
+  {
+    "id": "cargo_exchange_workbench_additional_double_slot_upgrade",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "Tool Box",
+    "name_en": "Tool Box",
+    "category": "custom_node_furniture",
+    "unlock_cost_usd": 300000,
+    "buy_usd": 400000,
+    "years_required": 0,
+    "prerequisites": [
+      "cargo_exchange_workbench_additional_slot_upgrade"
+    ],
+    "unlocks": [],
+    "x": 480,
+    "y": -1080,
+    "size": "2 × 2",
+    "stats": [
+      [
+        "Extra cargo slots",
+        "2"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/cargo_exchange_workbench_additional_double_slot_upgrade.webp"
+  },
+  {
+    "id": "cargo_exchange_workbench_speedup_upgrade_1",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Печатная машинка",
+    "name_en": "Label Printer",
+    "category": "custom_node_furniture",
+    "unlock_cost_usd": 15000,
+    "buy_usd": 30000,
+    "years_required": 0,
+    "prerequisites": [
+      "cargo_exchange_workbench_1"
+    ],
+    "unlocks": [
+      "cargo_exchange_workbench_speedup_upgrade_2"
+    ],
+    "x": 600,
+    "y": -540,
+    "size": "2 × 2",
+    "fence_price_min_usd": 12000,
+    "fence_price_max_usd": 18000,
+    "stats": [
+      [
+        "Speedup",
+        "+15%"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/cargo_exchange_workbench_speedup_upgrade_1.webp"
+  },
+  {
+    "id": "cargo_exchange_workbench_speedup_upgrade_2",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "Label Printer",
+    "name_en": "Label Printer",
+    "category": "custom_node_furniture",
+    "unlock_cost_usd": 75000,
+    "buy_usd": 150000,
+    "years_required": 0,
+    "prerequisites": [
+      "cargo_exchange_workbench_speedup_upgrade_1"
+    ],
+    "unlocks": [],
+    "x": 600,
+    "y": -1080,
+    "size": "2 × 2",
+    "stats": [
+      [
+        "Speedup",
+        "+25%"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/cargo_exchange_workbench_speedup_upgrade_2.webp"
+  },
+  {
+    "id": "first_aid_cabinet_1",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Аптечка первой помощи",
+    "name_en": "First Aid Cabinet",
+    "category": "custom_node_furniture",
+    "unlock_cost_usd": 5000,
+    "buy_usd": 15000,
+    "years_required": 0,
+    "prerequisites": [],
+    "unlocks": [],
+    "x": 240,
+    "y": -360,
+    "size": "2 × 2",
+    "fence_price_min_usd": 6000,
+    "fence_price_max_usd": 9000,
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/first_aid_cabinet_1.webp"
+  },
+  {
+    "id": "storage_4",
+    "tier": 1,
+    "rarity": 1,
+    "name_ru": "Малая тумба",
+    "name_en": "Small Nightstand",
+    "category": "custom_node_furniture",
+    "unlock_cost_usd": 15000,
+    "buy_usd": 4000,
+    "years_required": 0,
+    "prerequisites": [],
+    "unlocks": [
+      "storage_1",
+      "storage_5"
+    ],
+    "x": 960,
+    "y": -360,
+    "size": "2 × 2",
+    "fence_price_min_usd": 1600,
+    "fence_price_max_usd": 2400,
+    "stats": [
+      [
+        "Capacity",
+        "6 × 9 cells"
+      ],
+      [
+        "Hacking without a key",
+        "Yes"
+      ],
+      [
+        "Hacking time",
+        "1 s"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/storage_4.webp"
+  },
+  {
+    "id": "storage_1",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Малый сейф",
+    "name_en": "Small Safe",
+    "category": "custom_node_furniture",
+    "unlock_cost_usd": 50000,
+    "buy_usd": 32000,
+    "years_required": 0,
+    "prerequisites": [
+      "storage_4"
+    ],
+    "unlocks": [
+      "storage_2"
+    ],
+    "x": 840,
+    "y": -540,
+    "size": "2 × 2",
+    "fence_price_min_usd": 12800,
+    "fence_price_max_usd": 19200,
+    "stats": [
+      [
+        "Capacity",
+        "6 × 9 cells"
+      ],
+      [
+        "Hacking without a key",
+        "No"
+      ],
+      [
+        "Hacking time",
+        "1 s"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/storage_1.webp"
+  },
+  {
+    "id": "storage_2",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Средний сейф",
+    "name_en": "Medium Safe",
+    "category": "custom_node_furniture",
+    "unlock_cost_usd": 100000,
+    "buy_usd": 68000,
+    "years_required": 0,
+    "prerequisites": [
+      "storage_1"
+    ],
+    "unlocks": [
+      "storage_3"
+    ],
+    "x": 840,
+    "y": -720,
+    "size": "2 × 2",
+    "fence_price_min_usd": 27200,
+    "fence_price_max_usd": 40800,
+    "stats": [
+      [
+        "Capacity",
+        "6 × 18 cells"
+      ],
+      [
+        "Hacking without a key",
+        "No"
+      ],
+      [
+        "Hacking time",
+        "1 s"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/storage_2.webp"
+  },
+  {
+    "id": "storage_3",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "Большой сейф",
+    "name_en": "Large Safe",
+    "category": "custom_node_furniture",
+    "unlock_cost_usd": 150000,
+    "buy_usd": 127000,
+    "years_required": 0,
+    "prerequisites": [
+      "storage_2"
+    ],
+    "unlocks": [],
+    "x": 840,
+    "y": -1080,
+    "size": "2 × 2",
+    "fence_price_min_usd": 50800,
+    "fence_price_max_usd": 76200,
+    "stats": [
+      [
+        "Capacity",
+        "6 × 27 cells"
+      ],
+      [
+        "Hacking without a key",
+        "No"
+      ],
+      [
+        "Hacking time",
+        "1 s"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/storage_3.webp"
+  },
+  {
+    "id": "storage_5",
+    "tier": 2,
+    "rarity": 2,
+    "name_ru": "Средняя тумба",
+    "name_en": "Medium Nightstand",
+    "category": "custom_node_furniture",
+    "unlock_cost_usd": 30000,
+    "buy_usd": 29200,
+    "years_required": 0,
+    "prerequisites": [
+      "storage_4"
+    ],
+    "unlocks": [
+      "storage_6"
+    ],
+    "x": 960,
+    "y": -720,
+    "size": "2 × 2",
+    "fence_price_min_usd": 11680,
+    "fence_price_max_usd": 17520,
+    "stats": [
+      [
+        "Capacity",
+        "6 × 18 cells"
+      ],
+      [
+        "Hacking without a key",
+        "Yes"
+      ],
+      [
+        "Hacking time",
+        "1 s"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/storage_5.webp"
+  },
+  {
+    "id": "storage_6",
+    "tier": 3,
+    "rarity": 4,
+    "name_ru": "Большая тумба",
+    "name_en": "Large Nightstand",
+    "category": "custom_node_furniture",
+    "unlock_cost_usd": 50000,
+    "buy_usd": 45400,
+    "years_required": 0,
+    "prerequisites": [
+      "storage_5"
+    ],
+    "unlocks": [],
+    "x": 960,
+    "y": -1080,
+    "size": "2 × 2",
+    "fence_price_min_usd": 18160,
+    "fence_price_max_usd": 27240,
+    "stats": [
+      [
+        "Capacity",
+        "6 × 27 cells"
+      ],
+      [
+        "Hacking without a key",
+        "Yes"
+      ],
+      [
+        "Hacking time",
+        "1 s"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/storage_6.webp"
+  },
+  {
+    "id": "shelving_1",
+    "tier": 1,
+    "rarity": 1,
+    "name_ru": "Малый стеллаж",
+    "name_en": "Small Rack",
+    "category": "custom_node_furniture",
+    "unlock_cost_usd": 12000,
+    "buy_usd": 3500,
+    "years_required": 0,
+    "prerequisites": [],
+    "unlocks": [
+      "shelving_2",
+      "shelving_4"
+    ],
+    "x": 1080,
+    "y": -360,
+    "size": "2 × 2",
+    "fence_price_min_usd": 1400,
+    "fence_price_max_usd": 2100,
+    "stats": [
+      [
+        "Slots",
+        "6"
+      ],
+      [
+        "Protected",
+        "No"
+      ],
+      [
+        "Hacking time",
+        "1 s"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/shelving_1.webp"
+  },
+  {
+    "id": "shelving_2",
+    "tier": 2,
+    "rarity": 2,
+    "name_ru": "Средний стеллаж",
+    "name_en": "Medium Rack",
+    "category": "custom_node_furniture",
+    "unlock_cost_usd": 25000,
+    "buy_usd": 26500,
+    "years_required": 0,
+    "prerequisites": [
+      "shelving_1"
+    ],
+    "unlocks": [
+      "shelving_3"
+    ],
+    "x": 1080,
+    "y": -720,
+    "size": "2 × 2",
+    "fence_price_min_usd": 10600,
+    "fence_price_max_usd": 15900,
+    "stats": [
+      [
+        "Slots",
+        "9"
+      ],
+      [
+        "Protected",
+        "No"
+      ],
+      [
+        "Hacking time",
+        "1 s"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/shelving_2.webp"
+  },
+  {
+    "id": "shelving_3",
+    "tier": 3,
+    "rarity": 4,
+    "name_ru": "Большой стеллаж",
+    "name_en": "Large Rack",
+    "category": "custom_node_furniture",
+    "unlock_cost_usd": 45000,
+    "buy_usd": 46500,
+    "years_required": 0,
+    "prerequisites": [
+      "shelving_2"
+    ],
+    "unlocks": [],
+    "x": 1080,
+    "y": -1080,
+    "size": "2 × 2",
+    "fence_price_min_usd": 18600,
+    "fence_price_max_usd": 27900,
+    "stats": [
+      [
+        "Slots",
+        "12"
+      ],
+      [
+        "Protected",
+        "No"
+      ],
+      [
+        "Hacking time",
+        "1 s"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/shelving_3.webp"
+  },
+  {
+    "id": "shelving_4",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Малый стеллаж-клетка",
+    "name_en": "Small Security Cabinet",
+    "category": "custom_node_furniture",
+    "unlock_cost_usd": 40000,
+    "buy_usd": 30300,
+    "years_required": 30,
+    "prerequisites": [
+      "shelving_1"
+    ],
+    "unlocks": [
+      "shelving_5"
+    ],
+    "x": 1200,
+    "y": -540,
+    "size": "2 × 2",
+    "fence_price_min_usd": 12120,
+    "fence_price_max_usd": 18180,
+    "stats": [
+      [
+        "Slots",
+        "6"
+      ],
+      [
+        "Protected",
+        "Yes"
+      ],
+      [
+        "Hacking time",
+        "1 s"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/shelving_4.webp"
+  },
+  {
+    "id": "shelving_5",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Средний стеллаж-клетка",
+    "name_en": "Medium Security Cabinet",
+    "category": "custom_node_furniture",
+    "unlock_cost_usd": 90000,
+    "buy_usd": 70000,
+    "years_required": 140,
+    "prerequisites": [
+      "shelving_4"
+    ],
+    "unlocks": [
+      "shelving_6"
+    ],
+    "x": 1200,
+    "y": -720,
+    "size": "2 × 2",
+    "fence_price_min_usd": 28000,
+    "fence_price_max_usd": 42000,
+    "stats": [
+      [
+        "Slots",
+        "9"
+      ],
+      [
+        "Protected",
+        "Yes"
+      ],
+      [
+        "Hacking time",
+        "1 s"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/shelving_5.webp"
+  },
+  {
+    "id": "shelving_6",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "Большой стеллаж-клетка",
+    "name_en": "Large Security Cabinet",
+    "category": "custom_node_furniture",
+    "unlock_cost_usd": 130000,
+    "buy_usd": 132000,
+    "years_required": 500,
+    "prerequisites": [
+      "shelving_5"
+    ],
+    "unlocks": [],
+    "x": 1200,
+    "y": -1080,
+    "size": "2 × 2",
+    "fence_price_min_usd": 52800,
+    "fence_price_max_usd": 79200,
+    "stats": [
+      [
+        "Slots",
+        "12"
+      ],
+      [
+        "Protected",
+        "Yes"
+      ],
+      [
+        "Hacking time",
+        "1 s"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/shelving_6.webp"
+  },
+  {
+    "id": "car_lift_1",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Car Lift",
+    "name_en": "Car Lift",
+    "category": "custom_node_houses",
+    "unlock_cost_usd": 5000,
+    "buy_usd": 10000,
+    "years_required": 0,
+    "prerequisites": [],
+    "unlocks": [
+      "workshop_building_1",
+      "car_garage_1"
+    ],
+    "x": -480,
+    "y": -360,
+    "size": "2 × 2",
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/car_lift_1.webp"
+  },
+  {
+    "id": "car_garage_1",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Автогараж",
+    "name_en": "Car Garage",
+    "category": "custom_node_houses",
+    "unlock_cost_usd": 10000,
+    "buy_usd": 25000,
+    "years_required": 0,
+    "prerequisites": [
+      "car_lift_1"
+    ],
+    "unlocks": [
+      "car_garage_2"
+    ],
+    "x": -540,
+    "y": -540,
+    "size": "2 × 2",
+    "fence_price_min_usd": 10000,
+    "fence_price_max_usd": 15000,
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/car_garage_1.webp"
+  },
+  {
+    "id": "car_garage_2",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Большой автогараж",
+    "name_en": "Large Car Garage",
+    "category": "custom_node_houses",
+    "unlock_cost_usd": 40000,
+    "buy_usd": 70000,
+    "years_required": 0,
+    "prerequisites": [
+      "car_garage_1"
+    ],
+    "unlocks": [
+      "helicopter_garage_1"
+    ],
+    "x": -540,
+    "y": -720,
+    "size": "2 × 2",
+    "fence_price_min_usd": 28000,
+    "fence_price_max_usd": 42000,
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/car_garage_2.webp"
+  },
+  {
+    "id": "helicopter_garage_1",
+    "tier": 2,
+    "rarity": 5,
+    "name_ru": "Вертолетная площадка",
+    "name_en": "Helipad",
+    "category": "custom_node_houses",
+    "unlock_cost_usd": 200000,
+    "buy_usd": 500000,
+    "years_required": 0,
+    "prerequisites": [
+      "car_garage_2"
+    ],
+    "unlocks": [],
+    "x": -540,
+    "y": -1080,
+    "size": "2 × 2",
+    "fence_price_min_usd": 200000,
+    "fence_price_max_usd": 300000,
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/helicopter_garage_1.webp"
+  },
+  {
+    "id": "workshop_building_1",
+    "tier": 1,
+    "rarity": 4,
+    "name_ru": "Мастерская",
+    "name_en": "Workshop",
+    "category": "custom_node_houses",
+    "unlock_cost_usd": 125000,
+    "buy_usd": 75000,
+    "years_required": 0,
+    "prerequisites": [
+      "car_lift_1"
+    ],
+    "unlocks": [
+      "storage_building_1"
+    ],
+    "x": -420,
+    "y": -540,
+    "size": "2 × 2",
+    "fence_price_min_usd": 30000,
+    "fence_price_max_usd": 45000,
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/workshop_building_1.webp"
+  },
+  {
+    "id": "storage_building_1",
+    "tier": 1,
+    "rarity": 4,
+    "name_ru": "Склад",
+    "name_en": "Warehouse",
+    "category": "custom_node_houses",
+    "unlock_cost_usd": 130000,
+    "buy_usd": 100000,
+    "years_required": 0,
+    "prerequisites": [
+      "workshop_building_1"
+    ],
+    "unlocks": [],
+    "x": -420,
+    "y": -720,
+    "size": "2 × 2",
+    "fence_price_min_usd": 40000,
+    "fence_price_max_usd": 60000,
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/storage_building_1.webp"
+  },
+  {
+    "id": "cargo_manifest_2_cumulative",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Cargo Sheet",
+    "name_en": "Cargo Sheet",
+    "category": "custom_node_gadjets",
+    "unlock_cost_usd": 50000,
+    "buy_usd": 30000,
+    "years_required": 410,
+    "prerequisites": [
+      "action_camera_1_cumulative"
+    ],
+    "unlocks": [],
+    "x": 2400,
+    "y": -720,
+    "size": "2 × 1",
+    "stats": [
+      [
+        "Points needed to fill",
+        "12"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/cargo_manifest_2_cumulative.webp"
+  },
+  {
+    "id": "narco_farm_1",
+    "tier": 1,
+    "rarity": 4,
+    "name_ru": "Плантация",
+    "name_en": "Grow Room",
+    "category": "custom_node_farm",
+    "unlock_cost_usd": 150000,
+    "buy_usd": 100000,
+    "years_required": 0,
+    "prerequisites": [],
+    "unlocks": [
+      "cargo_charge_workbench_garden_bed"
+    ],
+    "x": 1560,
+    "y": -360,
+    "size": "2 × 2",
+    "fence_price_min_usd": 40000,
+    "fence_price_max_usd": 60000,
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/narco_farm_1.webp"
+  },
+  {
+    "id": "cargo_charge_workbench_garden_bed",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Стол для рассады",
+    "name_en": "Grow Table",
+    "category": "custom_node_farm",
+    "unlock_cost_usd": 30000,
+    "buy_usd": 40000,
+    "years_required": 0,
+    "prerequisites": [
+      "narco_farm_1"
+    ],
+    "unlocks": [
+      "fan_1"
+    ],
+    "x": 1560,
+    "y": -540,
+    "size": "2 × 2",
+    "fence_price_min_usd": 16000,
+    "fence_price_max_usd": 24000,
+    "stats": [
+      [
+        "Cargo slots",
+        "6"
+      ],
+      [
+        "Tick period",
+        "36 s"
+      ],
+      [
+        "Collecting the result",
+        "5 s"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/cargo_charge_workbench_garden_bed.webp"
+  },
+  {
+    "id": "fan_1",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Вентилятор",
+    "name_en": "Fan",
+    "category": "custom_node_farm",
+    "unlock_cost_usd": 100000,
+    "buy_usd": 25000,
+    "years_required": 0,
+    "prerequisites": [
+      "cargo_charge_workbench_garden_bed"
+    ],
+    "unlocks": [
+      "water_pump_2"
+    ],
+    "x": 1560,
+    "y": -720,
+    "size": "2 × 2",
+    "fence_price_min_usd": 10000,
+    "fence_price_max_usd": 15000,
+    "stats": [
+      [
+        "Speedup",
+        "+12%"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/fan_1.webp"
+  },
+  {
+    "id": "water_pump_2",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Водяной насос",
+    "name_en": "Water Pump",
+    "category": "custom_node_farm",
+    "unlock_cost_usd": 200000,
+    "buy_usd": 70000,
+    "years_required": 0,
+    "prerequisites": [
+      "fan_1"
+    ],
+    "unlocks": [
+      "uv_lamp_3"
+    ],
+    "x": 1560,
+    "y": -900,
+    "size": "2 × 2",
+    "fence_price_min_usd": 28000,
+    "fence_price_max_usd": 42000,
+    "stats": [
+      [
+        "Speedup",
+        "+14%"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/water_pump_2.webp"
+  },
+  {
+    "id": "uv_lamp_3",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "Ультрафиолетовая лампа",
+    "name_en": "UV Lamp",
+    "category": "custom_node_farm",
+    "unlock_cost_usd": 500000,
+    "buy_usd": 250000,
+    "years_required": 0,
+    "prerequisites": [
+      "water_pump_2"
+    ],
+    "unlocks": [],
+    "x": 1560,
+    "y": -1080,
+    "size": "2 × 2",
+    "fence_price_min_usd": 100000,
+    "fence_price_max_usd": 150000,
+    "stats": [
+      [
+        "Speedup",
+        "+24%"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/uv_lamp_3.webp"
+  },
+  {
+    "id": "meth_lab_1",
+    "tier": 1,
+    "rarity": 4,
+    "name_ru": "Химическая лаборатория",
+    "name_en": "Chemical Laboratory",
+    "category": "custom_node_farm",
+    "unlock_cost_usd": 160000,
+    "buy_usd": 110000,
+    "years_required": 0,
+    "prerequisites": [],
+    "unlocks": [
+      "cargo_workbench_lab_table_1",
+      "cargo_production_workbench_1"
+    ],
+    "x": 1680,
+    "y": -360,
+    "size": "2 × 2",
+    "fence_price_min_usd": 44000,
+    "fence_price_max_usd": 66000,
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/meth_lab_1.webp"
+  },
+  {
+    "id": "cargo_workbench_lab_table_1",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Lab Table",
+    "name_en": "Lab Table",
+    "category": "custom_node_farm",
+    "unlock_cost_usd": 10000,
+    "buy_usd": 15000,
+    "years_required": 0,
+    "prerequisites": [
+      "meth_lab_1"
+    ],
+    "unlocks": [
+      "cargo_open_workbench_upgrade_additional_slot_2"
+    ],
+    "x": 1680,
+    "y": -540,
+    "size": "2 × 2",
+    "stats": [
+      [
+        "Slots",
+        "2"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/cargo_workbench_lab_table_1.webp"
+  },
+  {
+    "id": "cargo_open_workbench_upgrade_additional_slot_2",
+    "tier": 2,
+    "rarity": 2,
+    "name_ru": "Laboratory Scales",
+    "name_en": "Laboratory Scales",
+    "category": "custom_node_farm",
+    "unlock_cost_usd": 15000,
+    "buy_usd": 15000,
+    "years_required": 335,
+    "prerequisites": [
+      "cargo_workbench_lab_table_1"
+    ],
+    "unlocks": [],
+    "x": 1680,
+    "y": -900,
+    "size": "2 × 2",
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/cargo_open_workbench_upgrade_additional_slot_2.webp"
+  },
+  {
+    "id": "cargo_production_workbench_1",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Chemical Reactor",
+    "name_en": "Chemical Reactor",
+    "category": "custom_node_farm",
+    "unlock_cost_usd": 20000,
+    "buy_usd": 40000,
+    "years_required": 0,
+    "prerequisites": [
+      "meth_lab_1"
+    ],
+    "unlocks": [
+      "cargo_production_workbench_2",
+      "cargo_production_workbench_upgrade_engine_1",
+      "cargo_charge_workbench_lab_freezer_1"
+    ],
+    "x": 1800,
+    "y": -540,
+    "size": "2 × 2",
+    "stats": [
+      [
+        "Cycle length",
+        "900 s"
+      ],
+      [
+        "Cycles",
+        "4"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/cargo_production_workbench_1.webp"
+  },
+  {
+    "id": "cargo_production_workbench_2",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Chemical Reactor",
+    "name_en": "Chemical Reactor",
+    "category": "custom_node_farm",
+    "unlock_cost_usd": 150000,
+    "buy_usd": 300000,
+    "years_required": 0,
+    "prerequisites": [
+      "cargo_production_workbench_1"
+    ],
+    "unlocks": [
+      "cargo_production_workbench_3"
+    ],
+    "x": 1800,
+    "y": -900,
+    "size": "2 × 2",
+    "stats": [
+      [
+        "Cycle length",
+        "530 s"
+      ],
+      [
+        "Cycles",
+        "6"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/cargo_production_workbench_2.webp"
+  },
+  {
+    "id": "cargo_production_workbench_3",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "Chemical Reactor",
+    "name_en": "Chemical Reactor",
+    "category": "custom_node_farm",
+    "unlock_cost_usd": 350000,
+    "buy_usd": 700000,
+    "years_required": 0,
+    "prerequisites": [
+      "cargo_production_workbench_2"
+    ],
+    "unlocks": [],
+    "x": 1800,
+    "y": -1080,
+    "size": "2 × 2",
+    "stats": [
+      [
+        "Cycle length",
+        "337 s"
+      ],
+      [
+        "Cycles",
+        "8"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/cargo_production_workbench_3.webp"
+  },
+  {
+    "id": "cargo_production_workbench_upgrade_engine_1",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Industrial Engine",
+    "name_en": "Industrial Engine",
+    "category": "custom_node_farm",
+    "unlock_cost_usd": 10000,
+    "buy_usd": 20000,
+    "years_required": 0,
+    "prerequisites": [
+      "cargo_production_workbench_1"
+    ],
+    "unlocks": [
+      "cargo_production_workbench_upgrade_thermometer_1"
+    ],
+    "x": 1920,
+    "y": -720,
+    "size": "2 × 2",
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/cargo_production_workbench_upgrade_engine_1.webp"
+  },
+  {
+    "id": "cargo_production_workbench_upgrade_thermometer_1",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Industrial Thermometer",
+    "name_en": "Industrial Thermometer",
+    "category": "custom_node_farm",
+    "unlock_cost_usd": 50000,
+    "buy_usd": 120000,
+    "years_required": 0,
+    "prerequisites": [
+      "cargo_production_workbench_upgrade_engine_1"
+    ],
+    "unlocks": [
+      "CargoProductionWorkbenchUpgradeConverter1"
+    ],
+    "x": 1920,
+    "y": -900,
+    "size": "2 × 2",
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/cargo_production_workbench_upgrade_thermometer_1.webp"
+  },
+  {
+    "id": "CargoProductionWorkbenchUpgradeConverter1",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "Chemical Converter",
+    "name_en": "Chemical Converter",
+    "category": "custom_node_farm",
+    "unlock_cost_usd": 150000,
+    "buy_usd": 300000,
+    "years_required": 0,
+    "prerequisites": [
+      "cargo_production_workbench_upgrade_thermometer_1"
+    ],
+    "unlocks": [],
+    "x": 1920,
+    "y": -1080,
+    "size": "2 × 2",
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/CargoProductionWorkbenchUpgradeConverter1.webp"
+  },
+  {
+    "id": "cargo_charge_workbench_lab_freezer_1",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Промышленный фризер",
+    "name_en": "Industrial Freezer",
+    "category": "custom_node_farm",
+    "unlock_cost_usd": 15000,
+    "buy_usd": 20000,
+    "years_required": 0,
+    "prerequisites": [
+      "cargo_production_workbench_1"
+    ],
+    "unlocks": [
+      "cargo_charge_workbench_lab_freezer_2",
+      "cargo_charge_workbench_upgrade_evaporator_1"
+    ],
+    "x": 2040,
+    "y": -720,
+    "size": "2 × 2",
+    "fence_price_min_usd": 8000,
+    "fence_price_max_usd": 12000,
+    "stats": [
+      [
+        "Cargo slots",
+        "4"
+      ],
+      [
+        "Tick period",
+        "360 s"
+      ],
+      [
+        "Collecting the result",
+        "5 s"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/cargo_charge_workbench_lab_freezer_1.webp"
+  },
+  {
+    "id": "cargo_charge_workbench_lab_freezer_2",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Промышленный фризер",
+    "name_en": "Industrial Freezer",
+    "category": "custom_node_farm",
+    "unlock_cost_usd": 30000,
+    "buy_usd": 90000,
+    "years_required": 0,
+    "prerequisites": [
+      "cargo_charge_workbench_lab_freezer_1"
+    ],
+    "unlocks": [
+      "cargo_charge_workbench_lab_freezer_3"
+    ],
+    "x": 2040,
+    "y": -900,
+    "size": "2 × 2",
+    "fence_price_min_usd": 36000,
+    "fence_price_max_usd": 54000,
+    "stats": [
+      [
+        "Cargo slots",
+        "6"
+      ],
+      [
+        "Tick period",
+        "360 s"
+      ],
+      [
+        "Collecting the result",
+        "5 s"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/cargo_charge_workbench_lab_freezer_2.webp"
+  },
+  {
+    "id": "cargo_charge_workbench_lab_freezer_3",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "Промышленный фризер",
+    "name_en": "Industrial Freezer",
+    "category": "custom_node_farm",
+    "unlock_cost_usd": 100000,
+    "buy_usd": 250000,
+    "years_required": 0,
+    "prerequisites": [
+      "cargo_charge_workbench_lab_freezer_2"
+    ],
+    "unlocks": [],
+    "x": 2040,
+    "y": -1080,
+    "size": "2 × 2",
+    "fence_price_min_usd": 100000,
+    "fence_price_max_usd": 150000,
+    "stats": [
+      [
+        "Cargo slots",
+        "8"
+      ],
+      [
+        "Tick period",
+        "360 s"
+      ],
+      [
+        "Collecting the result",
+        "5 s"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/cargo_charge_workbench_lab_freezer_3.webp"
+  },
+  {
+    "id": "cargo_charge_workbench_upgrade_evaporator_1",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Improved Evaporator",
+    "name_en": "Improved Evaporator",
+    "category": "custom_node_farm",
+    "unlock_cost_usd": 40000,
+    "buy_usd": 100000,
+    "years_required": 0,
+    "prerequisites": [
+      "cargo_charge_workbench_lab_freezer_1"
+    ],
+    "unlocks": [
+      "cargo_charge_workbench_upgrade_refrigerant_1"
+    ],
+    "x": 2160,
+    "y": -900,
+    "size": "2 × 2",
+    "stats": [
+      [
+        "Speedup",
+        "+11,7%"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/cargo_charge_workbench_upgrade_evaporator_1.webp"
+  },
+  {
+    "id": "cargo_charge_workbench_upgrade_refrigerant_1",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "Quality Refrigerant",
+    "name_en": "Quality Refrigerant",
+    "category": "custom_node_farm",
+    "unlock_cost_usd": 100000,
+    "buy_usd": 250000,
+    "years_required": 0,
+    "prerequisites": [
+      "cargo_charge_workbench_upgrade_evaporator_1"
+    ],
+    "unlocks": [],
+    "x": 2160,
+    "y": -1080,
+    "size": "2 × 2",
+    "stats": [
+      [
+        "Speedup",
+        "+13%"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/cargo_charge_workbench_upgrade_refrigerant_1.webp"
+  },
+  {
+    "id": "action_camera_2_cumulative",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Action Camera",
+    "name_en": "Action Camera",
+    "category": "custom_node_gadjets",
+    "unlock_cost_usd": 35000,
+    "buy_usd": 30000,
+    "years_required": 0,
+    "prerequisites": [
+      "action_camera_1_cumulative"
+    ],
+    "unlocks": [
+      "action_camera_3_cumulative"
+    ],
+    "x": 2520,
+    "y": -720,
+    "size": "2 × 1",
+    "stats": [
+      [
+        "Points needed to fill",
+        "70"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/action_camera_2_cumulative.webp"
+  },
+  {
+    "id": "action_camera_3_cumulative",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "Action Camera",
+    "name_en": "Action Camera",
+    "category": "custom_node_gadjets",
+    "unlock_cost_usd": 80000,
+    "buy_usd": 50000,
+    "years_required": 0,
+    "prerequisites": [
+      "action_camera_2_cumulative"
+    ],
+    "unlocks": [],
+    "x": 2520,
+    "y": -1080,
+    "size": "2 × 1",
+    "stats": [
+      [
+        "Points needed to fill",
+        "100"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/action_camera_3_cumulative.webp"
+  },
+  {
+    "id": "collection_table",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Стол для коллекций",
+    "name_en": "Collection Table",
+    "category": "custom_node_furniture",
+    "unlock_cost_usd": 5000,
+    "buy_usd": 15000,
+    "years_required": 0,
+    "prerequisites": [],
+    "unlocks": [
+      "collection_upgrade_1"
+    ],
+    "x": 1320,
+    "y": -360,
+    "size": "2 × 2",
+    "fence_price_min_usd": 6000,
+    "fence_price_max_usd": 9000,
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/collection_table.webp"
+  },
+  {
+    "id": "frag_grenade_1",
+    "tier": 2,
+    "rarity": 5,
+    "name_ru": "Осколочная граната",
+    "name_en": "Frag Grenade",
+    "category": "custom_node_gears",
+    "unlock_cost_usd": 75000,
+    "buy_usd": 14960,
+    "years_required": 0,
+    "prerequisites": [
+      "smoke_grenade_1"
+    ],
+    "unlocks": [],
+    "x": 2580,
+    "y": 1080,
+    "size": "1 × 1",
+    "fence_price_min_usd": 5984,
+    "fence_price_max_usd": 8976,
+    "stats": [
+      [
+        "Reuse delay",
+        "1 s"
+      ],
+      [
+        "Draw",
+        "0.25 s"
+      ],
+      [
+        "Use",
+        "0.45 s"
+      ],
+      [
+        "After use",
+        "0.6 s"
+      ],
+      [
+        "Fuse timer",
+        "3 s"
+      ],
+      [
+        "Max damage",
+        "300"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/frag_grenade_1.webp"
+  },
+  {
+    "id": "cb45_m1",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "CB45 Mk1",
+    "name_en": "CB45 Mk1",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 15000,
+    "buy_usd": 3780,
+    "years_required": 15,
+    "prerequisites": [
+      "mc10_m1"
+    ],
+    "unlocks": [
+      "cb45_m2"
+    ],
+    "x": 900,
+    "y": 540,
+    "size": "3 × 2",
+    "fence_price_min_usd": 1512,
+    "fence_price_max_usd": 2268,
+    "stats": [
+      [
+        "Damage",
+        "14"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "545 rounds/min"
+      ],
+      [
+        "Magazine",
+        "25 rounds"
+      ],
+      [
+        "Full damage range",
+        "34"
+      ],
+      [
+        "Reload",
+        "2.4 s"
+      ],
+      [
+        "Aiming",
+        "0.25 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ],
+      [
+        "DPS",
+        "127"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/cb45_m1.webp"
+  },
+  {
+    "id": "cb45_m2",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "CB45 Mk2",
+    "name_en": "CB45 Mk2",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 30000,
+    "buy_usd": 3780,
+    "years_required": 25,
+    "prerequisites": [
+      "cb45_m1"
+    ],
+    "unlocks": [
+      "cb45_m3"
+    ],
+    "x": 900,
+    "y": 720,
+    "size": "3 × 2",
+    "fence_price_min_usd": 1512,
+    "fence_price_max_usd": 2268,
+    "stats": [
+      [
+        "Damage",
+        "14"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "545 rounds/min"
+      ],
+      [
+        "Magazine",
+        "25 rounds"
+      ],
+      [
+        "Full damage range",
+        "34"
+      ],
+      [
+        "Reload",
+        "2.4 s"
+      ],
+      [
+        "Aiming",
+        "0.2 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ],
+      [
+        "DPS",
+        "127"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/cb45_m2.webp"
+  },
+  {
+    "id": "cb45_m3",
+    "tier": 2,
+    "rarity": 2,
+    "name_ru": "CB45 Mk3",
+    "name_en": "CB45 Mk3",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 60000,
+    "buy_usd": 3780,
+    "years_required": 35,
+    "prerequisites": [
+      "cb45_m2"
+    ],
+    "unlocks": [],
+    "x": 900,
+    "y": 900,
+    "size": "3 × 2",
+    "fence_price_min_usd": 1512,
+    "fence_price_max_usd": 2268,
+    "stats": [
+      [
+        "Damage",
+        "14"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "545 rounds/min"
+      ],
+      [
+        "Magazine",
+        "40 rounds"
+      ],
+      [
+        "Full damage range",
+        "40"
+      ],
+      [
+        "Reload",
+        "2.4 s"
+      ],
+      [
+        "Aiming",
+        "0.2 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ],
+      [
+        "DPS",
+        "127"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/cb45_m3.webp"
+  },
+  {
+    "id": "starh_m1",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "STAR-H Mk1",
+    "name_en": "STAR-H Mk1",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 100000,
+    "buy_usd": 27500,
+    "years_required": 180,
+    "prerequisites": [
+      "kl545_m1"
+    ],
+    "unlocks": [
+      "starh_m2"
+    ],
+    "x": 1860,
+    "y": 540,
+    "size": "4 × 2",
+    "fence_price_min_usd": 11000,
+    "fence_price_max_usd": 16500,
+    "stats": [
+      [
+        "Damage",
+        "21"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "500 rounds/min"
+      ],
+      [
+        "Magazine",
+        "20 rounds"
+      ],
+      [
+        "Full damage range",
+        "50"
+      ],
+      [
+        "Reload",
+        "2.4 s"
+      ],
+      [
+        "Aiming",
+        "0.3 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ],
+      [
+        "DPS",
+        "175"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/starh_m1.webp"
+  },
+  {
+    "id": "starh_m2",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "STAR-H Mk2",
+    "name_en": "STAR-H Mk2",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 200000,
+    "buy_usd": 27500,
+    "years_required": 190,
+    "prerequisites": [
+      "starh_m1"
+    ],
+    "unlocks": [
+      "starh_m3"
+    ],
+    "x": 1860,
+    "y": 720,
+    "size": "4 × 2",
+    "fence_price_min_usd": 11000,
+    "fence_price_max_usd": 16500,
+    "stats": [
+      [
+        "Damage",
+        "21"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "500 rounds/min"
+      ],
+      [
+        "Magazine",
+        "20 rounds"
+      ],
+      [
+        "Full damage range",
+        "50"
+      ],
+      [
+        "Reload",
+        "2.4 s"
+      ],
+      [
+        "Aiming",
+        "0.25 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ],
+      [
+        "DPS",
+        "175"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/starh_m2.webp"
+  },
+  {
+    "id": "starh_m3",
+    "tier": 3,
+    "rarity": 4,
+    "name_ru": "STAR-H Mk3",
+    "name_en": "STAR-H Mk3",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 400000,
+    "buy_usd": 27500,
+    "years_required": 200,
+    "prerequisites": [
+      "starh_m2"
+    ],
+    "unlocks": [],
+    "x": 1860,
+    "y": 900,
+    "size": "4 × 2",
+    "fence_price_min_usd": 11000,
+    "fence_price_max_usd": 16500,
+    "stats": [
+      [
+        "Damage",
+        "21"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "500 rounds/min"
+      ],
+      [
+        "Magazine",
+        "40 rounds"
+      ],
+      [
+        "Full damage range",
+        "55"
+      ],
+      [
+        "Reload",
+        "2.4 s"
+      ],
+      [
+        "Aiming",
+        "0.25 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ],
+      [
+        "DPS",
+        "175"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/starh_m3.webp"
+  },
+  {
+    "id": "drm14_m1",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "DRM-14 Mk1",
+    "name_en": "DRM-14 Mk1",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 200000,
+    "buy_usd": 103500,
+    "years_required": 950,
+    "prerequisites": [
+      "rc556_m1"
+    ],
+    "unlocks": [
+      "drm14_m2"
+    ],
+    "x": 1740,
+    "y": 720,
+    "size": "4 × 2",
+    "fence_price_min_usd": 41400,
+    "fence_price_max_usd": 62100,
+    "stats": [
+      [
+        "Damage",
+        "34"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "240 rounds/min"
+      ],
+      [
+        "Magazine",
+        "10 rounds"
+      ],
+      [
+        "Full damage range",
+        "95"
+      ],
+      [
+        "Reload",
+        "2.5 s"
+      ],
+      [
+        "Aiming",
+        "0.3 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ],
+      [
+        "DPS",
+        "136"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/drm14_m1.webp"
+  },
+  {
+    "id": "drm14_m2",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "DRM-14 Mk2",
+    "name_en": "DRM-14 Mk2",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 400000,
+    "buy_usd": 103500,
+    "years_required": 975,
+    "prerequisites": [
+      "drm14_m1"
+    ],
+    "unlocks": [
+      "drm14_m3"
+    ],
+    "x": 1740,
+    "y": 900,
+    "size": "4 × 2",
+    "stats": [
+      [
+        "Damage",
+        "34"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "240 rounds/min"
+      ],
+      [
+        "Magazine",
+        "10 rounds"
+      ],
+      [
+        "Full damage range",
+        "95"
+      ],
+      [
+        "Reload",
+        "2.5 s"
+      ],
+      [
+        "Aiming",
+        "0.25 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/drm14_m2.webp"
+  },
+  {
+    "id": "drm14_m3",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "DRM-14 Mk3",
+    "name_en": "DRM-14 Mk3",
+    "category": "custom_node_ammo",
+    "unlock_cost_usd": 800000,
+    "buy_usd": 103500,
+    "years_required": 1000,
+    "prerequisites": [
+      "drm14_m2"
+    ],
+    "unlocks": [],
+    "x": 1740,
+    "y": 1080,
+    "size": "4 × 2",
+    "stats": [
+      [
+        "Damage",
+        "34"
+      ],
+      [
+        "Headshot",
+        "×1.5"
+      ],
+      [
+        "Rate of fire",
+        "240 rounds/min"
+      ],
+      [
+        "Magazine",
+        "20 rounds"
+      ],
+      [
+        "Full damage range",
+        "100"
+      ],
+      [
+        "Reload",
+        "2.5 s"
+      ],
+      [
+        "Aiming",
+        "0.25 s"
+      ],
+      [
+        "Draw",
+        "0.35 s"
+      ]
+    ],
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/drm14_m3.webp"
+  },
+  {
+    "id": "police_radio_1",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Полицейская рация",
+    "name_en": "Police Radio",
+    "category": "custom_node_gadjets",
+    "unlock_cost_usd": 25000,
+    "buy_usd": 10000,
+    "years_required": 60,
+    "prerequisites": [],
+    "unlocks": [],
+    "x": 3000,
+    "y": -360,
+    "size": "1 × 1",
+    "fence_price_min_usd": 1000,
+    "fence_price_max_usd": 1500,
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/police_radio_1.webp"
+  },
+  {
+    "id": "police_badge_1",
+    "tier": 1,
+    "rarity": 2,
+    "name_ru": "Sergeant's Badge",
+    "name_en": "Sergeant's Badge",
+    "category": "custom_node_documents",
+    "unlock_cost_usd": 30000,
+    "buy_usd": 8000,
+    "years_required": 0,
+    "prerequisites": [],
+    "unlocks": [
+      "police_badge_2"
+    ],
+    "x": -1140,
+    "y": -360,
+    "size": "1 × 1",
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/police_badge_1.webp"
+  },
+  {
+    "id": "police_badge_2",
+    "tier": 2,
+    "rarity": 4,
+    "name_ru": "Lieutenant's Badge",
+    "name_en": "Lieutenant's Badge",
+    "category": "custom_node_documents",
+    "unlock_cost_usd": 200000,
+    "buy_usd": 40000,
+    "years_required": 0,
+    "prerequisites": [
+      "police_badge_1"
+    ],
+    "unlocks": [
+      "police_badge_3"
+    ],
+    "x": -1140,
+    "y": -720,
+    "size": "1 × 1",
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/police_badge_2.webp"
+  },
+  {
+    "id": "police_badge_3",
+    "tier": 3,
+    "rarity": 5,
+    "name_ru": "Captain's Badge",
+    "name_en": "Captain's Badge",
+    "category": "custom_node_documents",
+    "unlock_cost_usd": 500000,
+    "buy_usd": 100000,
+    "years_required": 0,
+    "prerequisites": [
+      "police_badge_2"
+    ],
+    "unlocks": [],
+    "x": -1140,
+    "y": -1080,
+    "size": "1 × 1",
+    "source": "MetaForge & ROB RUN Wiki",
+    "icon": "/icons/shipments/police_badge_3.webp"
+  }
+]

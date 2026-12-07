@@ -1,0 +1,26 @@
+node_modules/
+.pnpm-store/
+.next/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Local secrets
+.env
+.env.local
+.env.*.local
+
+# Generated map tiles (built from raw/maps via `pnpm data:tiles`)
+apps/web/public/tiles/
+apps/web/public/maps/
+apps/web/public/icons/
+
+# Raw unpacked assets (PNG maps & screenshots)
+raw/
+
+# Local release archives
+dist-release/
+
+# OS & editor files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,61 @@
+{
+  "categoryName": "ROB RUN — Clan HQ",
+  "roles": [
+    { "key": "leader", "name": "Leader", "color": "#F59E0B", "hoist": true },
+    { "key": "officer", "name": "Officer", "color": "#34ACB2", "hoist": true },
+    { "key": "fighter", "name": "Fighter", "color": "#22C55E", "hoist": false },
+    { "key": "recruit", "name": "Recruit", "color": "#94A3B8", "hoist": false }
+  ],
+  "channels": [
+    {
+      "key": "applications",
+      "name": "📝-apply",
+      "topic": "Submit a clan membership application via the button below or /apply",
+      "access": "public_apply",
+      "outsideCategory": true
+    },
+    {
+      "key": "applicationsReview",
+      "name": "📋-applications-review",
+      "topic": "Officer & Leader review queue for clan applications",
+      "access": "staff"
+    },
+    {
+      "key": "announcements",
+      "name": "📢-clan-news",
+      "topic": "Wipe summaries, server number updates, Hall of Fame & clan announcements",
+      "access": "clan"
+    },
+    {
+      "key": "raidAlert",
+      "name": "🚨-raid-alert",
+      "topic": "Emergency /raid defense pings & base alerts",
+      "access": "clan"
+    },
+    {
+      "key": "heists",
+      "name": "💰-heists-and-convoys",
+      "topic": "Heist & Sales Center Convoy Defense signups synced with Clan HQ",
+      "access": "clan"
+    },
+    {
+      "key": "bizwars",
+      "name": "⚔️-bizwars",
+      "topic": "3v3 / 6v6 / 12v12 Business Wars schedule, bets & squad rosters",
+      "access": "clan"
+    },
+    {
+      "key": "stash",
+      "name": "📦-stash-and-shipments",
+      "topic": "Clan stash requests, decoders/fuses & shipment priorities",
+      "access": "clan"
+    },
+    {
+      "key": "streams",
+      "name": "📺-clan-streams",
+      "topic": "Live clan stream announcements (remember in-game Streamer Mode!)",
+      "access": "clan",
+      "optional": true
+    }
+  ]
+}

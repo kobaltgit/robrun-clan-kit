@@ -1,0 +1,108 @@
+[
+  {
+    "id": "barter_drill",
+    "output_item_id": "drill_1",
+    "output_name_ru": "Бур",
+    "output_name_en": "Drill",
+    "vendor_ru": "Подозрительная дверь (Мотель Ленни)",
+    "vendor_en": "Suspicious Door (Lenny's Motel)",
+    "cash_usd": 50000,
+    "ingredients": [
+      {
+        "item_id": "action_camera_1_cumulative",
+        "name_ru": "Экшн-камера",
+        "name_en": "Action Camera",
+        "qty": 2
+      },
+      {
+        "item_id": "usb_cracker_1",
+        "name_ru": "USB-взломщик",
+        "name_en": "USB Cracker",
+        "qty": 1
+      }
+    ],
+    "raw_summary_ru": "01 Бур Экшн-камера ×2 USB-взломщик ×50000 Наличные ПОЛУЧИТЬ Бур",
+    "raw_summary_en": "01 Drill Action Camera ×2 USB Hacking Tool ×50000 Cash GET Drill",
+    "source": "ROB RUN Wiki"
+  },
+  {
+    "id": "barter_glass_cutter",
+    "output_item_id": "glass_cutter_1",
+    "output_name_ru": "Стеклорез",
+    "output_name_en": "Glass Cutter",
+    "vendor_ru": "Подозрительная дверь (Мотель Ленни)",
+    "vendor_en": "Suspicious Door (Lenny's Motel)",
+    "cash_usd": 0,
+    "ingredients": [
+      {
+        "item_id": "code_tablet_1",
+        "name_ru": "Кодовый планшет",
+        "name_en": "Code Tablet",
+        "qty": 3
+      }
+    ],
+    "raw_summary_ru": "02 Стеклорез ×3 Кодовый планшет ПОЛУЧИТЬ Стеклорез",
+    "raw_summary_en": "02 Glass Cutter ×3 Code Tablet GET Glass Cutter",
+    "source": "ROB RUN Wiki"
+  },
+  {
+    "id": "barter_id_card_evidence",
+    "output_item_id": "idcard_key_1",
+    "output_name_ru": "ID-карта",
+    "output_name_en": "ID Card",
+    "vendor_ru": "Подозрительная дверь (Мотель Ленни)",
+    "vendor_en": "Suspicious Door (Lenny's Motel)",
+    "cash_usd": 0,
+    "ingredients": [
+      {
+        "item_id": "evidence_1",
+        "name_ru": "Улики",
+        "name_en": "Evidence",
+        "qty": 20
+      }
+    ],
+    "raw_summary_ru": "03 ID-карта ×20 Улики ПОЛУЧИТЬ ID-карта",
+    "raw_summary_en": "03 ID Card ×20 Evidence GET ID Card",
+    "source": "ROB RUN Wiki"
+  },
+  {
+    "id": "barter_decoder_upgrade",
+    "output_item_id": "decoder_purple",
+    "output_name_ru": "Фиолетовый декодер",
+    "output_name_en": "Purple Decoder",
+    "vendor_ru": "Подозрительная дверь (Мотель Ленни)",
+    "vendor_en": "Suspicious Door (Lenny's Motel)",
+    "cash_usd": 10000,
+    "ingredients": [
+      {
+        "item_id": "decoder_green",
+        "name_ru": "Зелёный декодер",
+        "name_en": "Green Decoder",
+        "qty": 3
+      }
+    ],
+    "raw_summary_ru": "05 Декодер ×3 Декодер ×10000 Наличные ПОЛУЧИТЬ Декодер",
+    "raw_summary_en": "05 Decoder ×3 Decoder ×10000 Cash GET Decoder",
+    "source": "ROB RUN Wiki"
+  },
+  {
+    "id": "barter_decoder_camera",
+    "output_item_id": "decoder_green",
+    "output_name_ru": "Декодер",
+    "output_name_en": "Decoder",
+    "vendor_ru": "Подозрительная дверь (Мотель Ленни)",
+    "vendor_en": "Suspicious Door (Lenny's Motel)",
+    "cash_usd": 0,
+    "ingredients": [
+      {
+        "item_id": "action_camera_1_cumulative",
+        "name_ru": "Экшн-камера",
+        "name_en": "Action Camera",
+        "qty": 1
+      }
+    ],
+    "raw_summary_ru": "06 Декодер Экшн-камера ПОЛУЧИТЬ Декодер",
+    "raw_summary_en": "06 Decoder Action Camera GET Decoder",
+    "source": "ROB RUN Wiki"
+  }
+]
