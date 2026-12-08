@@ -23,6 +23,7 @@
 - [x] Подготовить расширенный `README.md` (архитектура, быстрый старт, команды, обновление данных) и полное руководство пользователя/офицера `docs/user-guide.md`
 - [x] Привести код, права, голосовые каналы операций, историю киков/пермбанов (`Leader`), 8-топиковый SSE, иконки и документацию к 100% соответствию (`Spec-Kit 006`, v20 — 159 пунктов)
 - [x] Реализовать развёртывание «под ключ» на Linux VPS (`setup.sh`, `Caddyfile`, GitHub Actions → GHCR, `pnpm data:pack` для GitHub Releases, фикс `apps/web/Dockerfile` и публикация в `kobaltgit/robrun-clan-kit`, `Spec-Kit 007`)
+- [x] Усилить безопасность секретов и Compose (`fail-fast` в `auth.ts`/`bridge.ts`, `WEB_BIND_IP=127.0.0.1`, `docker-compose.dev.yml`), покрыть тестами API/бота и модуляризировать `scripts/sync-data.ts` (`Spec-Kit 008`)
 
 ---
 
@@ -47,3 +48,4 @@
 
 - `[2026-12-07 05:40:04]` **[ВЫПОЛНЕНО]** Релиз `Spec-Kit 006` (v20) развёрнут на Proxmox LXC CT `109` (`192.168.5.110`): пересобраны `robrun-web-1` и `robrun-bot-1`, применена миграция `0003`, проверены `/api/health`, `/login`, иконки (`id_card.webp`, `idcard_key_1.webp`, `vip_key_1.webp`, `HallFame.webp`) и подключение Discord-бота.
 - `[2026-12-07 06:14:15]` **[ВЫПОЛНЕНО]** По `Spec-Kit 007` (`007-vps-turnkey-assets-deploy`) реализовано развёртывание «под ключ» для Linux VPS (`setup.sh`, `Caddyfile`, профиль `caddy` в `docker-compose.yml`, `pnpm data:pack` в `scripts/pack-assets.ts`, CI/GHCR workflow `.github/workflows/release-images.yml`, фикс `apps/web/Dockerfile`, обновление `README.md` и `docs/user-guide.md`) и создан публичный GitHub-репозиторий `kobaltgit/robrun-clan-kit`. Добавлен и отмечен `[x]` пункт в сводке задач.
+- `[2026-12-08 06:55:19]` **[ВЫПОЛНЕНО]** По `Spec-Kit 008` (`008-security-tests-and-sync-refactor`) добавлена fail-fast проверка `SESSION_SECRET` и `INTERNAL_BRIDGE_SECRET` в `production`, убран дефолтный пароль `robrun_dev_password` и открытый `0.0.0.0` из `docker-compose.yml` (добавлен `docker-compose.dev.yml`), добавлены unit-тесты `apps/web` (+8) и `apps/bot` (+5), а также вынесены модули `scripts/sync/{types,http-csv,coords,catalogs}.ts` из `scripts/sync-data.ts`. Добавлен и отмечен `[x]` пункт в сводке задач.

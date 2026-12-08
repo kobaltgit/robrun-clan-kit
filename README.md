@@ -204,7 +204,7 @@ cp .env.example .env
 | `POSTGRES_PASSWORD` и `DATABASE_URL` | Надёжный пароль БД и строка `postgresql://robrun:<pass>@postgres:5432/robrun` |
 | `SESSION_SECRET` / `INTERNAL_BRIDGE_SECRET` | Случайные строки `32+` символов (`openssl rand -hex 32`) |
 | `DISCORD_CLIENT_ID` / `DISCORD_CLIENT_SECRET` / `DISCORD_BOT_TOKEN` / `DISCORD_GUILD_ID` | Ключи из Discord Developer Portal и ID сервера |
-| `COMPOSE_PROFILES` / `CADDY_SITE_ADDRESS` / `WEB_BIND_IP` | *(Для домена и авто-HTTPS)*: `COMPOSE_PROFILES=caddy`, `CADDY_SITE_ADDRESS=hq.myclan.gg`, `WEB_BIND_IP=127.0.0.1` |
+| `COMPOSE_PROFILES` / `CADDY_SITE_ADDRESS` / `WEB_BIND_IP` | По умолчанию `WEB_BIND_IP=127.0.0.1`. *(Для домена и авто-HTTPS)*: `COMPOSE_PROFILES=caddy`, `CADDY_SITE_ADDRESS=hq.myclan.gg` *(для доступа по IP без Caddy задайте `WEB_BIND_IP=0.0.0.0`)* |
 
 *(Переменные `TWITCH_CLIENT_ID`, `TWITCH_CLIENT_SECRET`, `YOUTUBE_API_KEY` опциональны — при их заполнении бот автоматически отслеживает начало и завершение эфиров Twitch/YouTube; без них доступна ручная команда `/stream`.)*
 
@@ -219,6 +219,9 @@ docker compose pull web bot && docker compose up -d
 
 # Либо локальная сборка из исходников (для форков / разработки):
 docker compose up -d --build
+
+# Локальная разработка без ручной настройки паролей БД и секретов (НЕ для продакшена):
+docker compose -f docker-compose.yml -f docker-compose.dev.yml up -d --build
 ```
 Проверьте здоровье: `curl http://localhost:3000/api/health` → `{"ok":true,"db":"connected"}`.
 
@@ -251,7 +254,7 @@ pnpm data:pack      # Упаковка public/{icons,maps,tiles} в dist-release
 ```bash
 pnpm install        # Установка зависимостей монорепо
 pnpm dev            # Параллельный запуск web + bot в dev-режиме
-pnpm test           # Юнит-тесты (@robrun/shared + @robrun/db)
+pnpm test           # Юнит-тесты (@robrun/shared, @robrun/db, @robrun/web, @robrun/bot)
 pnpm typecheck      # Проверка TypeScript во всех 4 пакетах
 pnpm build          # Production-сборка shared, db, bot и web
 ```

@@ -1,0 +1,21 @@
+# Local development override for docker-compose.yml (DO NOT use in production!)
+# Usage: docker compose -f docker-compose.yml -f docker-compose.dev.yml up -d
+services:
+  postgres:
+    ports:
+      - "127.0.0.1:5432:5432"
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-robrun_dev_password}
+
+  web:
+    ports:
+      - "127.0.0.1:${WEB_PORT:-3000}:3000"
+    environment:
+      DATABASE_URL: ${DATABASE_URL:-postgresql://robrun:robrun_dev_password@postgres:5432/robrun}
+      SESSION_SECRET: ${SESSION_SECRET:-dev_local_session_secret_for_compose_only_32chars}
+      INTERNAL_BRIDGE_SECRET: ${INTERNAL_BRIDGE_SECRET:-dev_local_bridge_secret_for_compose_only_32chars}
+
+  bot:
+    environment:
+      DATABASE_URL: ${DATABASE_URL:-postgresql://robrun:robrun_dev_password@postgres:5432/robrun}
+      INTERNAL_BRIDGE_SECRET: ${INTERNAL_BRIDGE_SECRET:-dev_local_bridge_secret_for_compose_only_32chars}

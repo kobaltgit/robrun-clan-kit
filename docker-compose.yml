@@ -4,7 +4,7 @@ services:
     restart: unless-stopped
     environment:
       POSTGRES_USER: ${POSTGRES_USER:-robrun}
-      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-robrun_dev_password}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
       POSTGRES_DB: ${POSTGRES_DB:-robrun}
     volumes:
       - pgdata:/var/lib/postgresql/data
@@ -24,15 +24,15 @@ services:
       postgres:
         condition: service_healthy
     ports:
-      - "${WEB_BIND_IP:-0.0.0.0}:${WEB_PORT:-3000}:3000"
+      - "${WEB_BIND_IP:-127.0.0.1}:${WEB_PORT:-3000}:3000"
     environment:
       NODE_ENV: production
       PORT: "3000"
       HOSTNAME: "0.0.0.0"
       APP_URL: ${APP_URL:-http://localhost:3000}
-      DATABASE_URL: ${DATABASE_URL:-postgresql://robrun:robrun_dev_password@postgres:5432/robrun}
-      SESSION_SECRET: ${SESSION_SECRET}
-      INTERNAL_BRIDGE_SECRET: ${INTERNAL_BRIDGE_SECRET}
+      DATABASE_URL: ${DATABASE_URL:?Set DATABASE_URL in .env}
+      SESSION_SECRET: ${SESSION_SECRET:?Set SESSION_SECRET in .env}
+      INTERNAL_BRIDGE_SECRET: ${INTERNAL_BRIDGE_SECRET:?Set INTERNAL_BRIDGE_SECRET in .env}
       BOT_BRIDGE_URL: http://bot:3001
       DISCORD_CLIENT_ID: ${DISCORD_CLIENT_ID}
       DISCORD_CLIENT_SECRET: ${DISCORD_CLIENT_SECRET}
@@ -59,8 +59,8 @@ services:
     environment:
       NODE_ENV: production
       APP_URL: ${APP_URL:-http://localhost:3000}
-      DATABASE_URL: ${DATABASE_URL:-postgresql://robrun:robrun_dev_password@postgres:5432/robrun}
-      INTERNAL_BRIDGE_SECRET: ${INTERNAL_BRIDGE_SECRET}
+      DATABASE_URL: ${DATABASE_URL:?Set DATABASE_URL in .env}
+      INTERNAL_BRIDGE_SECRET: ${INTERNAL_BRIDGE_SECRET:?Set INTERNAL_BRIDGE_SECRET in .env}
       INTERNAL_BRIDGE_PORT: "3001"
       DISCORD_CLIENT_ID: ${DISCORD_CLIENT_ID}
       DISCORD_BOT_TOKEN: ${DISCORD_BOT_TOKEN}

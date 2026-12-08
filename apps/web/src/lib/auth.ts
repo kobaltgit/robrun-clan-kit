@@ -12,6 +12,7 @@ import {
 import type { ClanRank, SupportedLang } from "@robrun/shared";
 
 const COOKIE_NAME = "robrun_session";
+const DEV_FALLBACK_SESSION_SECRET = "dev_insecure_session_secret_change_me";
 
 export interface SessionPayload {
   userId: number;
@@ -20,7 +21,14 @@ export interface SessionPayload {
 }
 
 function getSecret(): string {
-  return process.env.SESSION_SECRET || "dev_insecure_session_secret_change_me";
+  const secret = process.env.SESSION_SECRET?.trim();
+  if (
+    process.env.NODE_ENV === "production" &&
+    (!secret || secret === DEV_FALLBACK_SESSION_SECRET || secret.startsWith("change_me"))
+  ) {
+    throw new Error("SESSION_SECRET must be set to a secure non-default value in production");
+  }
+  return secret || DEV_FALLBACK_SESSION_SECRET;
 }
 
 export function signSessionToken(payload: SessionPayload): string {
